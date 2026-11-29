@@ -18,6 +18,15 @@
     <itunes:image href=""/>
 
     <item>
+        <title>ヒップホップ界の常識は世間の非常識な件 - 2026年11月30日</title>
+        <description>配信者: Rap_EJ</description>
+        <link>https://www.youtube.com/@rap_ej</link>
+        <guid isPermaLink="false">11-30：ヒップホップ界の常識は世間の非常識な件.m4a</guid>
+        <pubDate>Sun, 29 Nov 2026 11:02:40 +0000</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/rap_ej/11-30%EF%BC%9A%E3%83%92%E3%83%83%E3%83%97%E3%83%9B%E3%83%83%E3%83%97%E7%95%8C%E3%81%AE%E5%B8%B8%E8%AD%98%E3%81%AF%E4%B8%96%E9%96%93%E3%81%AE%E9%9D%9E%E5%B8%B8%E8%AD%98%E3%81%AA%E4%BB%B6.m4a" length="9690602" type="audio/mp4"/>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
         <title>ドーパミンに疲れた現代人のためのスローでチルなR&amp;B入門 - 2026年11月23日</title>
         <description>配信者: Rap_EJ</description>
         <link>https://www.youtube.com/@rap_ej</link>
@@ -51,15 +60,6 @@
         <guid isPermaLink="false">11-02：EJはディスクユニオンで選んだ5枚のアルバムでヒップホップ50年の歴史を解説でき.m4a</guid>
         <pubDate>Sun, 01 Nov 2026 11:04:54 +0000</pubDate>
         <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/rap_ej/11-02%EF%BC%9AEJ%E3%81%AF%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AF%E3%83%A6%E3%83%8B%E3%82%AA%E3%83%B3%E3%81%A7%E9%81%B8%E3%82%93%E3%81%A05%E6%9E%9A%E3%81%AE%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%E3%81%A7%E3%83%92%E3%83%83%E3%83%97%E3%83%9B%E3%83%83%E3%83%9750%E5%B9%B4%E3%81%AE%E6%AD%B4%E5%8F%B2%E3%82%92%E8%A7%A3%E8%AA%AC%E3%81%A7%E3%81%8D.m4a" length="12466746" type="audio/mp4"/>
-        <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-        <title>EJは選んだアルバム5枚でヒップホップ50年の歴史を解説できるのか？ - 2026年11月02日</title>
-        <description>配信者: Rap_EJ</description>
-        <link>https://www.youtube.com/@rap_ej</link>
-        <guid isPermaLink="false">11-02：EJは選んだアルバム5枚でヒップホップ50年の歴史を解説できるのか？.m4a</guid>
-        <pubDate>Sun, 01 Nov 2026 13:10:26 +0000</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/rap_ej/11-02%EF%BC%9AEJ%E3%81%AF%E9%81%B8%E3%82%93%E3%81%A0%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A05%E6%9E%9A%E3%81%A7%E3%83%92%E3%83%83%E3%83%97%E3%83%9B%E3%83%83%E3%83%9750%E5%B9%B4%E3%81%AE%E6%AD%B4%E5%8F%B2%E3%82%92%E8%A7%A3%E8%AA%AC%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%AE%E3%81%8B%EF%BC%9F.m4a" length="12466746" type="audio/mp4"/>
         <itunes:explicit>no</itunes:explicit>
     </item>
 </channel>
