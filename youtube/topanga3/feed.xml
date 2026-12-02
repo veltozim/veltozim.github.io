@@ -18,6 +18,15 @@
     <itunes:image href=""/>
 
     <item>
+        <title>TOPANGA TV 726 SFL第9節進行中！ - 2026年12月03日</title>
+        <description>配信者: トパンガ</description>
+        <link>https://www.youtube.com/@topanga3</link>
+        <guid isPermaLink="false">12-03：TOPANGA TV 726 SFL第9節進行中！.m4a</guid>
+        <pubDate>Wed, 02 Dec 2026 13:03:52 +0000</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/topanga3/12-03%EF%BC%9ATOPANGA%20TV%20726%20SFL%E7%AC%AC9%E7%AF%80%E9%80%B2%E8%A1%8C%E4%B8%AD%EF%BC%81.m4a" length="65566188" type="audio/mp4"/>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
         <title>TOPANGA TV 725 第16回トパチャリ エントリー開始しました！ - 2026年11月26日</title>
         <description>配信者: トパンガ</description>
         <link>https://www.youtube.com/@topanga3</link>
@@ -51,15 +60,6 @@
         <guid isPermaLink="false">11-18：勝ちたがりTV664 SFL第8節進行中！.m4a</guid>
         <pubDate>Tue, 17 Nov 2026 20:09:30 +0000</pubDate>
         <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/topanga3/11-18%EF%BC%9A%E5%8B%9D%E3%81%A1%E3%81%9F%E3%81%8C%E3%82%8ATV664%20SFL%E7%AC%AC8%E7%AF%80%E9%80%B2%E8%A1%8C%E4%B8%AD%EF%BC%81.m4a" length="98714169" type="audio/mp4"/>
-        <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-        <title>TOPANGA TV 723 SFL第7節終了！ - 2026年11月12日</title>
-        <description>配信者: トパンガ</description>
-        <link>https://www.youtube.com/@topanga3</link>
-        <guid isPermaLink="false">11-12：TOPANGA TV 723 SFL第7節終了！.m4a</guid>
-        <pubDate>Wed, 11 Nov 2026 20:06:57 +0000</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/topanga3/11-12%EF%BC%9ATOPANGA%20TV%20723%20SFL%E7%AC%AC7%E7%AF%80%E7%B5%82%E4%BA%86%EF%BC%81.m4a" length="72944858" type="audio/mp4"/>
         <itunes:explicit>no</itunes:explicit>
     </item>
 </channel>
