@@ -6,8 +6,15 @@
     <description>TokioHot100 の音声Podcast (FMJ)</description>
     <language>ja</language>
     <itunes:category text="News"/>
-    <lastBuildDate>Sat, 05 Dec 2026 18:00:13 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 18:02:44 -0000</lastBuildDate>
     
+    <item>
+      <title>TokioHot100 - 2026年12月06日 (木村カエラ（14時頃〜）)</title>
+      <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/TokioHot100/20261206_TokioHot100_%E6%9C%A8%E6%9D%91%E3%82%AB%E3%82%A8%E3%83%A9%EF%BC%8814%E6%99%82%E9%A0%83%E3%80%9C%EF%BC%89.aac" length="86543603" type="audio/aac" />
+      <guid isPermaLink="false">20261206_TokioHot100_木村カエラ（14時頃〜）.aac</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 -0000</pubDate>
+      <itunes:duration>03:54:00</itunes:duration>
+    </item>
     <item>
       <title>TokioHot100 - 2026年11月29日 (BREIMEN（14時頃〜）)</title>
       <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/TokioHot100/20261129_TokioHot100_BREIMEN%EF%BC%8814%E6%99%82%E9%A0%83%E3%80%9C%EF%BC%89.aac" length="86543329" type="audio/aac" />
