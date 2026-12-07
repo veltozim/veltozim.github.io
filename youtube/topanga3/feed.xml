@@ -18,6 +18,15 @@
     <itunes:image href=""/>
 
     <item>
+        <title>【全編視聴は『Wizfan』】TOPANGA CHAMPIONSHIP FUTU - 2026年12月08日</title>
+        <description>配信者: トパンガ</description>
+        <link>https://www.youtube.com/@topanga3</link>
+        <guid isPermaLink="false">12-08：【全編視聴は『Wizfan』】TOPANGA CHAMPIONSHIP FUTU.m4a</guid>
+        <pubDate>Mon, 07 Dec 2026 13:11:20 +0000</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/topanga3/12-08%EF%BC%9A%E3%80%90%E5%85%A8%E7%B7%A8%E8%A6%96%E8%81%B4%E3%81%AF%E3%80%8EWizfan%E3%80%8F%E3%80%91TOPANGA%20CHAMPIONSHIP%20FUTU.m4a" length="242546482" type="audio/mp4"/>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
         <title>TOPANGA TV 726 SFL第9節進行中！ - 2026年12月03日</title>
         <description>配信者: トパンガ</description>
         <link>https://www.youtube.com/@topanga3</link>
@@ -51,15 +60,6 @@
         <guid isPermaLink="false">11-25：勝ちたがりTV665 今週末はワールドウォリアー.m4a</guid>
         <pubDate>Tue, 24 Nov 2026 20:07:16 +0000</pubDate>
         <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/topanga3/11-25%EF%BC%9A%E5%8B%9D%E3%81%A1%E3%81%9F%E3%81%8C%E3%82%8ATV665%20%E4%BB%8A%E9%80%B1%E6%9C%AB%E3%81%AF%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%82%A6%E3%82%A9%E3%83%AA%E3%82%A2%E3%83%BC.m4a" length="97583015" type="audio/mp4"/>
-        <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-        <title>TOPANGA TV 724 今週末はトパチャンフューチャーズU22予選！ - 2026年11月19日</title>
-        <description>配信者: トパンガ</description>
-        <link>https://www.youtube.com/@topanga3</link>
-        <guid isPermaLink="false">11-19：TOPANGA TV 724 今週末はトパチャンフューチャーズU22予選！.m4a</guid>
-        <pubDate>Wed, 18 Nov 2026 20:10:24 +0000</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/topanga3/11-19%EF%BC%9ATOPANGA%20TV%20724%20%E4%BB%8A%E9%80%B1%E6%9C%AB%E3%81%AF%E3%83%88%E3%83%91%E3%83%81%E3%83%A3%E3%83%B3%E3%83%95%E3%83%A5%E3%83%BC%E3%83%81%E3%83%A3%E3%83%BC%E3%82%BAU22%E4%BA%88%E9%81%B8%EF%BC%81.m4a" length="90369301" type="audio/mp4"/>
         <itunes:explicit>no</itunes:explicit>
     </item>
 </channel>
