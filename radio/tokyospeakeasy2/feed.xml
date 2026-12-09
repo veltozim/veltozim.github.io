@@ -6,8 +6,15 @@
     <description>tokyospeakeasy の音声Podcast (FMT)</description>
     <language>ja</language>
     <itunes:category text="News"/>
-    <lastBuildDate>Tue, 08 Dec 2026 18:02:34 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:01:56 -0000</lastBuildDate>
     
+    <item>
+      <title>tokyospeakeasy - 2026年12月10日 (天野ひろゆき（キャイ〜ン）＆土屋敏男)</title>
+      <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/tokyospeakeasy2/20261210_tokyospeakeasy_%E5%A4%A9%E9%87%8E%E3%81%B2%E3%82%8D%E3%82%86%E3%81%8D%EF%BC%88%E3%82%AD%E3%83%A3%E3%82%A4%E3%80%9C%E3%83%B3%EF%BC%89%EF%BC%86%E5%9C%9F%E5%B1%8B%E6%95%8F%E7%94%B7.aac" length="22190646" type="audio/aac" />
+      <guid isPermaLink="false">20261210_tokyospeakeasy_天野ひろゆき（キャイ〜ン）＆土屋敏男.aac</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 -0000</pubDate>
+      <itunes:duration>01:00:00</itunes:duration>
+    </item>
     <item>
       <title>tokyospeakeasy - 2026年12月09日 (阿部進之介＆山田孝之)</title>
       <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/tokyospeakeasy2/20261209_tokyospeakeasy_%E9%98%BF%E9%83%A8%E9%80%B2%E4%B9%8B%E4%BB%8B%EF%BC%86%E5%B1%B1%E7%94%B0%E5%AD%9D%E4%B9%8B.aac" length="22190622" type="audio/aac" />
