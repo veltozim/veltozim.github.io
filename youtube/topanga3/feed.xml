@@ -18,6 +18,15 @@
     <itunes:image href=""/>
 
     <item>
+        <title>【全編視聴は『Wizfan』】TOPANGA CHAMPIONSHIP FUTU - 2026年12月11日</title>
+        <description>配信者: トパンガ</description>
+        <link>https://www.youtube.com/@topanga3</link>
+        <guid isPermaLink="false">12-11：【全編視聴は『Wizfan』】TOPANGA CHAMPIONSHIP FUTU.m4a</guid>
+        <pubDate>Thu, 10 Dec 2026 20:13:58 +0000</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/topanga3/12-11%EF%BC%9A%E3%80%90%E5%85%A8%E7%B7%A8%E8%A6%96%E8%81%B4%E3%81%AF%E3%80%8EWizfan%E3%80%8F%E3%80%91TOPANGA%20CHAMPIONSHIP%20FUTU.m4a" length="50106331" type="audio/mp4"/>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
         <title>TOPANGA TV 727 SFL第10節進行中！ - 2026年12月10日</title>
         <description>配信者: トパンガ</description>
         <link>https://www.youtube.com/@topanga3</link>
@@ -51,15 +60,6 @@
         <guid isPermaLink="false">12-03：TOPANGA TV 726 SFL第9節進行中！.m4a</guid>
         <pubDate>Wed, 02 Dec 2026 13:03:52 +0000</pubDate>
         <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/topanga3/12-03%EF%BC%9ATOPANGA%20TV%20726%20SFL%E7%AC%AC9%E7%AF%80%E9%80%B2%E8%A1%8C%E4%B8%AD%EF%BC%81.m4a" length="65566188" type="audio/mp4"/>
-        <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-        <title>勝ちたがりTV666 SFL第9節進行中！ - 2026年12月03日</title>
-        <description>配信者: トパンガ</description>
-        <link>https://www.youtube.com/@topanga3</link>
-        <guid isPermaLink="false">12-03：勝ちたがりTV666 SFL第9節進行中！.m4a</guid>
-        <pubDate>Wed, 02 Dec 2026 20:05:51 +0000</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/topanga3/12-03%EF%BC%9A%E5%8B%9D%E3%81%A1%E3%81%9F%E3%81%8C%E3%82%8ATV666%20SFL%E7%AC%AC9%E7%AF%80%E9%80%B2%E8%A1%8C%E4%B8%AD%EF%BC%81.m4a" length="73533428" type="audio/mp4"/>
         <itunes:explicit>no</itunes:explicit>
     </item>
 </channel>
