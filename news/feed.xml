@@ -8,7 +8,7 @@
     <link>https://veltozim.github.io/news/feed.xml</link>
     <atom:link href="https://veltozim.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 19:09:44 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 20:09:11 +0900</lastBuildDate>
     <itunes:author>ニュースまとめ</itunes:author>
     <itunes:summary>Yahoo!ニューストピックスから選んだニュースを、1時間ごとに自動でまとめて読み上げる個人用ポッドキャスト。</itunes:summary>
     <itunes:owner>
@@ -17,6 +17,29 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="News"/>
 
+    <item>
+        <title>12月11日 20時のニュース</title>
+        <description>・加藤シゲアキ 体調不良で活動休止
+・「転生」でヒットに グラスや菓子
+・アフリカ 女子選手への暴力が深刻
+・消費減税法案 参院特別委で否決
+・死亡陸尉 体拘束され暴行受けたか
+・特殊詐欺 警察官を装う手口が増加
+・ゲド戦記翻訳 清水真砂子さん死去
+・26年の熊本地震 関連死新たに3人
+・パンチくん 亡骸の傍にぬいぐるみ
+・楽天 今季までロッテのソト獲得へ
+・久保建英 全3得点に絡む大活躍
+・青学・原監督退任へ 3年間の準備
+・「おばさん」忘年会で受けた暴言
+・小型機不明 破片のようなもの発見
+・風俗店性交で妊娠 言えず2度出産</description>
+        <guid isPermaLink="false">2026-12-11-2000</guid>
+        <pubDate>Fri, 11 Dec 2026 20:00:00 +0900</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-11-2000.mp3" length="11202187" type="audio/mpeg"/>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:duration>00:15:33</itunes:duration>
+    </item>
     <item>
         <title>12月11日 19時のニュース</title>
         <description>・ゆうちゃみ新喜劇登場 秘話明かす
