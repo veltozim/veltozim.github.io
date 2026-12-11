@@ -8,7 +8,7 @@
     <link>https://veltozim.github.io/news/feed.xml</link>
     <atom:link href="https://veltozim.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 18:32:48 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 19:09:44 +0900</lastBuildDate>
     <itunes:author>ニュースまとめ</itunes:author>
     <itunes:summary>Yahoo!ニューストピックスから選んだニュースを、1時間ごとに自動でまとめて読み上げる個人用ポッドキャスト。</itunes:summary>
     <itunes:owner>
@@ -17,6 +17,29 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="News"/>
 
+    <item>
+        <title>12月11日 19時のニュース</title>
+        <description>・ゆうちゃみ新喜劇登場 秘話明かす
+・楽天証券 漏洩で見舞金2000円相当
+・大量の懸賞品が未発送 講談社謝罪
+・東京インテリア 取適法違反で勧告
+・怒号も イスラエル国会は一時騒然
+・米大統領 イスラエル新首相に祝意
+・イラク政府「GTA6」の販売を禁止
+・入管収容死訴訟 国に賠償命令
+・東大「国際卓越研究大」に落選
+・私的訓練 小泉防衛相「強い怒り」
+・最期は自宅で 支える訪問薬剤師
+・北村総一朗さん死去 膵臓がんとは
+・島田麻央SP首位 今季世界最高点
+・冬の夜注意 歩行者の「蒸発現象」
+・ルフィ事件渡辺被告 弁償したい</description>
+        <guid isPermaLink="false">2026-12-11-1900</guid>
+        <pubDate>Fri, 11 Dec 2026 19:00:00 +0900</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-11-1900.mp3" length="12264534" type="audio/mpeg"/>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:duration>00:17:02</itunes:duration>
+    </item>
     <item>
         <title>12月11日 18時のニュース</title>
         <description>・なぜ配信で刺激的な作品可能 考察
