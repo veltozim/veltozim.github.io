@@ -8,7 +8,7 @@
     <link>https://veltozim.github.io/news/feed.xml</link>
     <atom:link href="https://veltozim.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:08:36 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:08:41 +0900</lastBuildDate>
     <itunes:author>ニュースまとめ</itunes:author>
     <itunes:summary>Yahoo!ニューストピックスから選んだニュースを、1時間ごとに自動でまとめて読み上げる個人用ポッドキャスト。</itunes:summary>
     <itunes:owner>
@@ -17,6 +17,29 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="News"/>
 
+    <item>
+        <title>12月12日 7時のニュース</title>
+        <description>・紅白ウラトーク オードリーが司会
+・俳優は受け身 賀来賢人の危機感
+・ジャングリア最低でも1者買収提案
+・楽天証券 漏洩で見舞金2000円相当
+・楽天証券の情報流出 集団訴訟へ
+・イスラエルに新政権 中東への影響
+・イスラエル新政権 今後の焦点は
+・正気でない トランプ氏がFRB批判
+・消費減税法案 参院特別委で否決
+・5年間の防衛費66兆3000億円 首相
+・ゲド戦記翻訳 清水真砂子さん死去
+・「内密出産」指針 政府が改定検討
+・阪神がユニを一新 「胸番号」復活
+・米大統領 イスラエル新首相に祝意
+・番狂わせ 早田ひなが世界1位破る</description>
+        <guid isPermaLink="false">2026-12-12-0700</guid>
+        <pubDate>Sat, 12 Dec 2026 07:00:00 +0900</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-12-0700.mp3" length="11374281" type="audio/mpeg"/>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:duration>00:15:47</itunes:duration>
+    </item>
     <item>
         <title>12月12日 1時のニュース</title>
         <description>・紅白ウラトーク オードリーが司会
@@ -108,29 +131,6 @@
         <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-11-2200.mp3" length="13249142" type="audio/mpeg"/>
         <itunes:explicit>no</itunes:explicit>
         <itunes:duration>00:18:24</itunes:duration>
-    </item>
-    <item>
-        <title>12月11日 21時のニュース</title>
-        <description>・白鳥久美子 子の発達巡り語った訳
-・楽天証券の情報流出 集団訴訟へ
-・イタリア産生ハム 輸入再開合意へ
-・中国車輸出 初の1000万台突破
-・デジタルユーロ導入へEU政治合意
-・イスラエル ネタニヤフ氏が退陣
-・米誌・今年の人 AnthropicのCEO
-・イスラエル新政権 今後の焦点は
-・パンチくん天国へ みんなの思い出
-・安保関連費5年総額80兆円超 調整
-・13-14日 九州など警報級大雨恐れ
-・過酷レースで女性1位 挑戦する訳
-・阪神がユニを一新 「胸番号」復活
-・センバツ21世紀枠 候補9校が決定
-・番狂わせ 早田ひなが世界1位破る</description>
-        <guid isPermaLink="false">2026-12-11-2100</guid>
-        <pubDate>Fri, 11 Dec 2026 21:00:00 +0900</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-11-2100.mp3" length="8908845" type="audio/mpeg"/>
-        <itunes:explicit>no</itunes:explicit>
-        <itunes:duration>00:12:22</itunes:duration>
     </item>
 </channel>
 </rss>
