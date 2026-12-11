@@ -8,7 +8,7 @@
     <link>https://veltozim.github.io/news/feed.xml</link>
     <atom:link href="https://veltozim.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 10:45:07 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:44:02 +0900</lastBuildDate>
     <itunes:author>ニュースまとめ</itunes:author>
     <itunes:summary>Yahoo!ニューストピックスから選んだニュースを、1時間ごとに自動でまとめて読み上げる個人用ポッドキャスト。</itunes:summary>
     <itunes:owner>
@@ -17,6 +17,29 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="News"/>
 
+    <item>
+        <title>12月11日 17時のニュース</title>
+        <description>・ポール・サイモン 4月に来日公演
+・日村勇紀 段階的な活動再開目指す
+・田中圭3年ぶり連ドラ主演 金髪姿
+・Claudeで暗号解読手法開発 禁止
+・全銀協 借り入れ情報など流出か
+・楽天証券 情報最大163万件漏えい
+・サントリー障害 11日出荷業務停止
+・東京株が下落 終値5万8000円割れ
+・ジャングリア最低でも1者買収提案
+・イスラエルに新政権 中東への影響
+・芥川賞候補5作発表 19歳大学生ら
+・小沢氏系新党 年内結成で調整
+・紅白ウラトーク オードリーが司会
+・好きな女性アナTBS田村アナ3連覇
+・中継 楽天証券の楠社長が記者会見</description>
+        <guid isPermaLink="false">2026-12-11-1736</guid>
+        <pubDate>Fri, 11 Dec 2026 17:36:00 +0900</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-11-1736.mp3" length="8708851" type="audio/mpeg"/>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:duration>00:12:05</itunes:duration>
+    </item>
     <item>
         <title>12月11日 10時のニュース</title>
         <description>・デジタルユーロ導入へEU政治合意
