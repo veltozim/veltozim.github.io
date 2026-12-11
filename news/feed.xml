@@ -8,7 +8,7 @@
     <link>https://veltozim.github.io/news/feed.xml</link>
     <atom:link href="https://veltozim.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:44:02 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:32:48 +0900</lastBuildDate>
     <itunes:author>ニュースまとめ</itunes:author>
     <itunes:summary>Yahoo!ニューストピックスから選んだニュースを、1時間ごとに自動でまとめて読み上げる個人用ポッドキャスト。</itunes:summary>
     <itunes:owner>
@@ -17,6 +17,29 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="News"/>
 
+    <item>
+        <title>12月11日 18時のニュース</title>
+        <description>・なぜ配信で刺激的な作品可能 考察
+・香取慎吾 首相役は僕にとって転機
+・レミオ 番組観覧当選メール誤配信
+・Google 画像生成AIの新モデル発表
+・テレビ専用インスタ 日本でも提供
+・SNS発達 芸能界「禊」働きにくく
+・脊髄損傷の再生医療新薬 有効性は
+・日本の水星探査機 欧州機と分離
+・最新宇宙望遠鏡の画像 NASA公開
+・エルニーニョ 過去最大さらに更新
+・硤合さん メダル授与に「感激」
+・正気でない トランプ氏がFRB批判
+・回転寿司は「2強時代」に突入か
+・路上プロポーズ映り 世界から祝福
+・ニホンザルの「パンチくん」死ぬ</description>
+        <guid isPermaLink="false">2026-12-11-1826</guid>
+        <pubDate>Fri, 11 Dec 2026 18:26:00 +0900</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-11-1826.mp3" length="7976587" type="audio/mpeg"/>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:duration>00:11:04</itunes:duration>
+    </item>
     <item>
         <title>12月11日 17時のニュース</title>
         <description>・ポール・サイモン 4月に来日公演
