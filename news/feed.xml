@@ -8,7 +8,7 @@
     <link>https://veltozim.github.io/news/feed.xml</link>
     <atom:link href="https://veltozim.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 20:09:11 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:06:11 +0900</lastBuildDate>
     <itunes:author>ニュースまとめ</itunes:author>
     <itunes:summary>Yahoo!ニューストピックスから選んだニュースを、1時間ごとに自動でまとめて読み上げる個人用ポッドキャスト。</itunes:summary>
     <itunes:owner>
@@ -17,6 +17,29 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="News"/>
 
+    <item>
+        <title>12月11日 21時のニュース</title>
+        <description>・白鳥久美子 子の発達巡り語った訳
+・楽天証券の情報流出 集団訴訟へ
+・イタリア産生ハム 輸入再開合意へ
+・中国車輸出 初の1000万台突破
+・デジタルユーロ導入へEU政治合意
+・イスラエル ネタニヤフ氏が退陣
+・米誌・今年の人 AnthropicのCEO
+・イスラエル新政権 今後の焦点は
+・パンチくん天国へ みんなの思い出
+・安保関連費5年総額80兆円超 調整
+・13-14日 九州など警報級大雨恐れ
+・過酷レースで女性1位 挑戦する訳
+・阪神がユニを一新 「胸番号」復活
+・センバツ21世紀枠 候補9校が決定
+・番狂わせ 早田ひなが世界1位破る</description>
+        <guid isPermaLink="false">2026-12-11-2100</guid>
+        <pubDate>Fri, 11 Dec 2026 21:00:00 +0900</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-11-2100.mp3" length="8908845" type="audio/mpeg"/>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:duration>00:12:22</itunes:duration>
+    </item>
     <item>
         <title>12月11日 20時のニュース</title>
         <description>・加藤シゲアキ 体調不良で活動休止
@@ -108,26 +131,6 @@
         <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-11-1736.mp3" length="8708851" type="audio/mpeg"/>
         <itunes:explicit>no</itunes:explicit>
         <itunes:duration>00:12:05</itunes:duration>
-    </item>
-    <item>
-        <title>12月11日 10時のニュース</title>
-        <description>・デジタルユーロ導入へEU政治合意
-・安保関連費5年総額80兆円超 調整
-・イスラエル ネタニヤフ氏が退陣
-・米誌・今年の人 AnthropicのCEO
-・イスラエル新政権 今後の焦点は
-・中国車輸出 初の1000万台突破
-・ウ大統領は恩知らずな発言 米長官
-・国会会期延長へ 1週間を軸に調整
-・就活前倒しへ 選考3月、内定7月に
-・MLBロックアウト 初交渉進展なし
-・高齢者の定義 働く現場に見る論点
-・MS製品脆弱性 政府更新呼びかけ</description>
-        <guid isPermaLink="false">2026-12-11-1039</guid>
-        <pubDate>Fri, 11 Dec 2026 10:39:00 +0900</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-11-1039.mp3" length="4895809" type="audio/mpeg"/>
-        <itunes:explicit>no</itunes:explicit>
-        <itunes:duration>00:06:47</itunes:duration>
     </item>
 </channel>
 </rss>
