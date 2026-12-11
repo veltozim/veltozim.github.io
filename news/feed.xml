@@ -8,7 +8,7 @@
     <link>https://veltozim.github.io/news/feed.xml</link>
     <atom:link href="https://veltozim.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 07:08:41 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:09:39 +0900</lastBuildDate>
     <itunes:author>ニュースまとめ</itunes:author>
     <itunes:summary>Yahoo!ニューストピックスから選んだニュースを、1時間ごとに自動でまとめて読み上げる個人用ポッドキャスト。</itunes:summary>
     <itunes:owner>
@@ -17,6 +17,29 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="News"/>
 
+    <item>
+        <title>12月12日 8時のニュース</title>
+        <description>・M-1審査員 博多大吉ら9人続投
+・マンション 地下DC稼働後に異変
+・ジャングリア最低でも1者買収提案
+・楽天証券の情報流出 集団訴訟へ
+・イスラエルに新政権 中東への影響
+・イスラエル新政権 今後の焦点は
+・正気でない トランプ氏がFRB批判
+・イラク政府「GTA6」の販売を禁止
+・消費減税法案 参院特別委で否決
+・5年間の防衛費66兆3000億円 首相
+・政治優先の防衛費増額 対米配慮
+・ゲド戦記翻訳 清水真砂子さん死去
+・国会会期23日まで延長 衆院が議決
+・陸自隊員死亡「指導役」が脅迫か
+・パンチくん死ぬ 世界各国で速報</description>
+        <guid isPermaLink="false">2026-12-12-0800</guid>
+        <pubDate>Sat, 12 Dec 2026 08:00:00 +0900</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-12-0800.mp3" length="13066703" type="audio/mpeg"/>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:duration>00:18:08</itunes:duration>
+    </item>
     <item>
         <title>12月12日 7時のニュース</title>
         <description>・紅白ウラトーク オードリーが司会
@@ -108,29 +131,6 @@
         <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-11-2300.mp3" length="10566157" type="audio/mpeg"/>
         <itunes:explicit>no</itunes:explicit>
         <itunes:duration>00:14:40</itunes:duration>
-    </item>
-    <item>
-        <title>12月11日 22時のニュース</title>
-        <description>・ポール・サイモン 4月に来日公演
-・紅白ウラトーク オードリーが司会
-・ゆうちゃみ新喜劇登場 秘話明かす
-・マンション 地下DC稼働後に異変
-・ジャングリア最低でも1者買収提案
-・楽天証券 漏洩で見舞金2000円相当
-・米誌・今年の人 AnthropicのCEO
-・イスラエル新政権 今後の焦点は
-・イスラエルに新政権 中東への影響
-・消費減税法案 参院特別委で否決
-・私的訓練 小泉防衛相「強い怒り」
-・特殊詐欺 警察官を装う手口が増加
-・イタリア産生ハム 輸入再開合意へ
-・イラク政府「GTA6」の販売を禁止
-・怒号も イスラエル国会は一時騒然</description>
-        <guid isPermaLink="false">2026-12-11-2200</guid>
-        <pubDate>Fri, 11 Dec 2026 22:00:00 +0900</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-11-2200.mp3" length="13249142" type="audio/mpeg"/>
-        <itunes:explicit>no</itunes:explicit>
-        <itunes:duration>00:18:24</itunes:duration>
     </item>
 </channel>
 </rss>
