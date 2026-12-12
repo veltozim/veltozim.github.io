@@ -8,7 +8,7 @@
     <link>https://veltozim.github.io/news/feed.xml</link>
     <atom:link href="https://veltozim.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 18:09:46 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 18:58:27 +0900</lastBuildDate>
     <itunes:author>ニュースまとめ</itunes:author>
     <itunes:summary>Yahoo!ニューストピックスから選んだニュースを、1時間ごとに自動でまとめて読み上げる個人用ポッドキャスト。</itunes:summary>
     <itunes:owner>
@@ -17,6 +17,29 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="News"/>
 
+    <item>
+        <title>12月12日 18時のニュース</title>
+        <description>・漫才師・宮川花子さん死去 72歳
+・宮川花子さん死去 骨髄移植は拒否
+・M-1審査員 入替ゼロの狙いとは
+・“お詫び金2000円”の楽天証券、「テスト環境に本番データ」の原因は？ 初報から3週間後の初会見で語ったこと
+・OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える
+・OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える
+・減税控え 食品値上げ前倒しの動き
+・Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
+・米露首脳 年末年始のウ停戦で一致
+・How strong is Hamas in Gaza after years of war?
+・医療費 3割負担へ段階的拡大案
+・政治優先の防衛費増額 対米配慮
+・Ryanair and Jet2 hit by data breach on 575,000 passengers
+・ももクロ佐々木 急性声帯炎の診断
+・箱根駅伝「シューズ競争」白熱</description>
+        <guid isPermaLink="false">2026-12-12-1849</guid>
+        <pubDate>Sat, 12 Dec 2026 18:49:00 +0900</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-12-1849.mp3" length="9745494" type="audio/mpeg"/>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:duration>00:13:32</itunes:duration>
+    </item>
     <item>
         <title>12月12日 18時のニュース</title>
         <description>・漫才師・宮川花子さん死去 72歳
@@ -108,29 +131,6 @@
         <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-12-1500.mp3" length="12189302" type="audio/mpeg"/>
         <itunes:explicit>no</itunes:explicit>
         <itunes:duration>00:16:55</itunes:duration>
-    </item>
-    <item>
-        <title>12月12日 14時のニュース</title>
-        <description>・漫才師・宮川花子さん死去 72歳
-・M-1審査員 博多大吉ら9人続投
-・日テレ「沸騰ワード10」来春終了
-・楽天証券の情報流出 集団訴訟へ
-・減税控え 食品値上げ前倒しの動き
-・マンション 地下DC稼働後に異変
-・イスラエルに新政権 中東への影響
-・正気でない トランプ氏がFRB批判
-・米露首脳 年末年始のウ停戦で一致
-・5年間の防衛費66兆3000億円 首相
-・私的訓練 小泉防衛相「強い怒り」
-・「内密出産」指針 政府が改定検討
-・北斎版画が4.7億円で落札 パリ
-・M-1審査員 入替ゼロの狙いとは
-・栃木のイチゴ とちあいかが9割に</description>
-        <guid isPermaLink="false">2026-12-12-1400</guid>
-        <pubDate>Sat, 12 Dec 2026 14:00:00 +0900</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-12-1400.mp3" length="10931663" type="audio/mpeg"/>
-        <itunes:explicit>no</itunes:explicit>
-        <itunes:duration>00:15:10</itunes:duration>
     </item>
 </channel>
 </rss>
