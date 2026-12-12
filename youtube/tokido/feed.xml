@@ -18,6 +18,15 @@
     <itunes:image href=""/>
 
     <item>
+        <title>Tokido&#39;s Saturday morning ( ｰ`дｰ´)SFLおつか - 2026年12月12日</title>
+        <description>配信者: ときどch</description>
+        <link>https://www.youtube.com/@tokido</link>
+        <guid isPermaLink="false">12-12：Tokido's Saturday morning ( ｰ`дｰ´)SFLおつか.m4a</guid>
+        <pubDate>Sat, 12 Dec 2026 11:10:12 +0000</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/tokido/12-12%EF%BC%9ATokido%27s%20Saturday%20morning%20%28%20%EF%BD%B0%60%D0%B4%EF%BD%B0%C2%B4%29SFL%E3%81%8A%E3%81%A4%E3%81%8B.m4a" length="23633417" type="audio/mp4"/>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
         <title>Tokido&#39;s Saturday morning (￣▽￣) 2026-12- - 2026年12月05日</title>
         <description>配信者: ときどch</description>
         <link>https://www.youtube.com/@tokido</link>
@@ -51,15 +60,6 @@
         <guid isPermaLink="false">11-07：Tokido's Saturday morning ( ･´ｰ･｀) 2026-.m4a</guid>
         <pubDate>Sat, 07 Nov 2026 11:16:26 +0000</pubDate>
         <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/tokido/11-07%EF%BC%9ATokido%27s%20Saturday%20morning%20%28%20%EF%BD%A5%C2%B4%EF%BD%B0%EF%BD%A5%EF%BD%80%29%202026-.m4a" length="77554546" type="audio/mp4"/>
-        <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-        <title>Tokido&#39;s Saturday morning ( ･´ｰ･｀) 2026- - 2026年10月31日</title>
-        <description>配信者: ときどch</description>
-        <link>https://www.youtube.com/@tokido</link>
-        <guid isPermaLink="false">10-31：Tokido's Saturday morning ( ･´ｰ･｀) 2026-.m4a</guid>
-        <pubDate>Sat, 31 Oct 2026 11:05:57 +0000</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/tokido/10-31%EF%BC%9ATokido%27s%20Saturday%20morning%20%28%20%EF%BD%A5%C2%B4%EF%BD%B0%EF%BD%A5%EF%BD%80%29%202026-.m4a" length="88679440" type="audio/mp4"/>
         <itunes:explicit>no</itunes:explicit>
     </item>
 </channel>
