@@ -8,7 +8,7 @@
     <link>https://veltozim.github.io/news/feed.xml</link>
     <atom:link href="https://veltozim.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 00:30:33 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:10:13 +0900</lastBuildDate>
     <itunes:author>ニュースまとめ</itunes:author>
     <itunes:summary>Yahoo!ニューストピックスから選んだニュースを、1時間ごとに自動でまとめて読み上げる個人用ポッドキャスト。</itunes:summary>
     <itunes:owner>
@@ -17,6 +17,24 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="News"/>
 
+    <item>
+        <title>12月13日 6時のニュース</title>
+        <description>・「M-1グランプリ2026」審査員が明らかに
+・宮川花子さん死去 骨髄移植は拒否
+・OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える
+・国費で育ったAIスタートアップ、海外に買われたら成果はどこへ 支援元のNEDOに聞いた
+・“お詫び金2000円”の楽天証券、「テスト環境に本番データ」の原因は？ 初報から3週間後の初会見で語ったこと
+・Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks
+・Trump’s Miami G20 is changing who gets a seat at the table – and on what terms
+・医療費 3割負担へ段階的拡大案
+・日産婦学会 内密出産の法制化要望
+・賃上げでも生活苦 見えない負担</description>
+        <guid isPermaLink="false">2026-12-13-0600</guid>
+        <pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-13-0600.mp3" length="12263594" type="audio/mpeg"/>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:duration>00:17:01</itunes:duration>
+    </item>
     <item>
         <title>12月13日 0時のニュース</title>
         <description>・「M-1グランプリ2026」審査員が明らかに
@@ -177,29 +195,6 @@
         <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-12-2100.mp3" length="13014980" type="audio/mpeg"/>
         <itunes:explicit>no</itunes:explicit>
         <itunes:duration>00:18:04</itunes:duration>
-    </item>
-    <item>
-        <title>12月12日 20時のニュース</title>
-        <description>・宮川花子さん死去 骨髄移植は拒否
-・漫才師・宮川花子さん死去 72歳
-・宮川花子さん死去 後輩芸人が追悼
-・OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える
-・GPT-6.3 Astra
-・国費で育ったAIスタートアップ、海外に買われたら成果はどこへ 支援元のNEDOに聞いた
-・減税控え 食品値上げ前倒しの動き
-・米露首脳 年末年始のウ停戦で一致
-・Myanmar genocide ruling exposes limits of international law
-・Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
-・5年間の防衛費66兆3000億円 首相
-・「内密出産」指針 政府が改定検討
-・A Statement from Cryptography Researchers
-・Xi-Putin-Trump summit was heavy on symbolism, light on substance – and not exactly a Yalta II
-・それパジャマ? 朗希に子供が質問</description>
-        <guid isPermaLink="false">2026-12-12-2000</guid>
-        <pubDate>Sat, 12 Dec 2026 20:00:00 +0900</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-12-2000.mp3" length="11305631" type="audio/mpeg"/>
-        <itunes:explicit>no</itunes:explicit>
-        <itunes:duration>00:15:42</itunes:duration>
     </item>
 </channel>
 </rss>
