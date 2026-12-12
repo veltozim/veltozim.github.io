@@ -8,7 +8,7 @@
     <link>https://veltozim.github.io/news/feed.xml</link>
     <atom:link href="https://veltozim.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 13:10:44 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:08:39 +0900</lastBuildDate>
     <itunes:author>ニュースまとめ</itunes:author>
     <itunes:summary>Yahoo!ニューストピックスから選んだニュースを、1時間ごとに自動でまとめて読み上げる個人用ポッドキャスト。</itunes:summary>
     <itunes:owner>
@@ -17,6 +17,29 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="News"/>
 
+    <item>
+        <title>12月12日 14時のニュース</title>
+        <description>・漫才師・宮川花子さん死去 72歳
+・M-1審査員 博多大吉ら9人続投
+・日テレ「沸騰ワード10」来春終了
+・楽天証券の情報流出 集団訴訟へ
+・減税控え 食品値上げ前倒しの動き
+・マンション 地下DC稼働後に異変
+・イスラエルに新政権 中東への影響
+・正気でない トランプ氏がFRB批判
+・米露首脳 年末年始のウ停戦で一致
+・5年間の防衛費66兆3000億円 首相
+・私的訓練 小泉防衛相「強い怒り」
+・「内密出産」指針 政府が改定検討
+・北斎版画が4.7億円で落札 パリ
+・M-1審査員 入替ゼロの狙いとは
+・栃木のイチゴ とちあいかが9割に</description>
+        <guid isPermaLink="false">2026-12-12-1400</guid>
+        <pubDate>Sat, 12 Dec 2026 14:00:00 +0900</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-12-1400.mp3" length="10931663" type="audio/mpeg"/>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:duration>00:15:10</itunes:duration>
+    </item>
     <item>
         <title>12月12日 13時のニュース</title>
         <description>・日テレ「沸騰ワード10」来春終了
@@ -108,29 +131,6 @@
         <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-12-1000.mp3" length="12801507" type="audio/mpeg"/>
         <itunes:explicit>no</itunes:explicit>
         <itunes:duration>00:17:46</itunes:duration>
-    </item>
-    <item>
-        <title>12月12日 9時のニュース</title>
-        <description>・M-1審査員 博多大吉ら9人続投
-・日テレ「沸騰ワード10」来春終了
-・マンション 地下DC稼働後に異変
-・ジャングリア最低でも1者買収提案
-・楽天証券の情報流出 集団訴訟へ
-・イスラエルに新政権 中東への影響
-・米露首脳 年末年始のウ停戦で一致
-・正気でない トランプ氏がFRB批判
-・イラク政府「GTA6」の販売を禁止
-・「内密出産」指針 政府が改定検討
-・政治優先の防衛費増額 対米配慮
-・ゲド戦記翻訳 清水真砂子さん死去
-・米大統領 イスラエル新首相に祝意
-・「転生」でヒットに グラスや菓子
-・国会会期23日まで延長 衆院が議決</description>
-        <guid isPermaLink="false">2026-12-12-0900</guid>
-        <pubDate>Sat, 12 Dec 2026 09:00:00 +0900</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-12-0900.mp3" length="11597785" type="audio/mpeg"/>
-        <itunes:explicit>no</itunes:explicit>
-        <itunes:duration>00:16:06</itunes:duration>
     </item>
 </channel>
 </rss>
