@@ -8,7 +8,7 @@
     <link>https://veltozim.github.io/news/feed.xml</link>
     <atom:link href="https://veltozim.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 20:11:24 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 21:10:46 +0900</lastBuildDate>
     <itunes:author>ニュースまとめ</itunes:author>
     <itunes:summary>Yahoo!ニューストピックスから選んだニュースを、1時間ごとに自動でまとめて読み上げる個人用ポッドキャスト。</itunes:summary>
     <itunes:owner>
@@ -17,6 +17,33 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="News"/>
 
+    <item>
+        <title>12月12日 21時のニュース</title>
+        <description>・M-1審査員 入替ゼロの狙いとは
+・宮川花子さん死去 骨髄移植は拒否
+・花子さん 最後の舞台は場内喝采
+・宮川花子さん死去 後輩芸人が追悼
+・国費で育ったAIスタートアップ、海外に買われたら成果はどこへ 支援元のNEDOに聞いた
+・“お詫び金2000円”の楽天証券、「テスト環境に本番データ」の原因は？ 初報から3週間後の初会見で語ったこと
+・OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える
+・Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に
+・減税控え 食品値上げ前倒しの動き
+・Trump’s Miami G20 is changing who gets a seat at the table – and on what terms
+・イスラエルに新政権 中東への影響
+・Will new Israeli leader Gadi Eisenkot give the stalled Gaza peace process renewed life?
+・EU agrees 22nd sanctions package against Russia, targeting athletes and shipping
+・政治優先の防衛費増額 対米配慮
+・医療費 3割負担へ段階的拡大案
+・5年間の防衛費66兆3000億円 首相
+・小5飼育カブトムシ 冬迎える珍事
+・「楽天証券離れ」止まらず？ 松井証券への国内株移管、12月は20倍の見込み
+・UK defence minister favours backchannels with Russia – a diplomacy expert explains why that would be fraught with danger</description>
+        <guid isPermaLink="false">2026-12-12-2100</guid>
+        <pubDate>Sat, 12 Dec 2026 21:00:00 +0900</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-12-2100.mp3" length="13014980" type="audio/mpeg"/>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:duration>00:18:04</itunes:duration>
+    </item>
     <item>
         <title>12月12日 20時のニュース</title>
         <description>・宮川花子さん死去 骨髄移植は拒否
@@ -108,29 +135,6 @@
         <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-12-1800.mp3" length="9628570" type="audio/mpeg"/>
         <itunes:explicit>no</itunes:explicit>
         <itunes:duration>00:13:22</itunes:duration>
-    </item>
-    <item>
-        <title>12月12日 17時のニュース</title>
-        <description>・漫才師・宮川花子さん死去 72歳
-・花子さん 最後の舞台は場内喝采
-・日テレ「沸騰ワード10」来春終了
-・楽天証券の情報流出 集団訴訟へ
-・減税控え 食品値上げ前倒しの動き
-・ハウス食品G ココイチ売却の背景
-・正気でない トランプ氏がFRB批判
-・イスラエルに新政権 中東への影響
-・米露首脳 年末年始のウ停戦で一致
-・「内密出産」指針 政府が改定検討
-・5年間の防衛費66兆3000億円 首相
-・政治優先の防衛費増額 対米配慮
-・本離れでも 紀伊国屋書店なぜ好調
-・ももクロ佐々木 急性声帯炎の診断
-・宮川花子さん死去 後輩芸人が追悼</description>
-        <guid isPermaLink="false">2026-12-12-1700</guid>
-        <pubDate>Sat, 12 Dec 2026 17:00:00 +0900</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-12-1700.mp3" length="12614053" type="audio/mpeg"/>
-        <itunes:explicit>no</itunes:explicit>
-        <itunes:duration>00:17:31</itunes:duration>
     </item>
 </channel>
 </rss>
