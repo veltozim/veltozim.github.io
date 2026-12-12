@@ -8,7 +8,7 @@
     <link>https://veltozim.github.io/news/feed.xml</link>
     <atom:link href="https://veltozim.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 16:14:32 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 17:16:34 +0900</lastBuildDate>
     <itunes:author>ニュースまとめ</itunes:author>
     <itunes:summary>Yahoo!ニューストピックスから選んだニュースを、1時間ごとに自動でまとめて読み上げる個人用ポッドキャスト。</itunes:summary>
     <itunes:owner>
@@ -17,6 +17,29 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="News"/>
 
+    <item>
+        <title>12月12日 17時のニュース</title>
+        <description>・漫才師・宮川花子さん死去 72歳
+・花子さん 最後の舞台は場内喝采
+・日テレ「沸騰ワード10」来春終了
+・楽天証券の情報流出 集団訴訟へ
+・減税控え 食品値上げ前倒しの動き
+・ハウス食品G ココイチ売却の背景
+・正気でない トランプ氏がFRB批判
+・イスラエルに新政権 中東への影響
+・米露首脳 年末年始のウ停戦で一致
+・「内密出産」指針 政府が改定検討
+・5年間の防衛費66兆3000億円 首相
+・政治優先の防衛費増額 対米配慮
+・本離れでも 紀伊国屋書店なぜ好調
+・ももクロ佐々木 急性声帯炎の診断
+・宮川花子さん死去 後輩芸人が追悼</description>
+        <guid isPermaLink="false">2026-12-12-1700</guid>
+        <pubDate>Sat, 12 Dec 2026 17:00:00 +0900</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-12-1700.mp3" length="12614053" type="audio/mpeg"/>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:duration>00:17:31</itunes:duration>
+    </item>
     <item>
         <title>12月12日 16時のニュース</title>
         <description>・M-1審査員 博多大吉ら9人続投
@@ -108,29 +131,6 @@
         <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-12-1300.mp3" length="13183313" type="audio/mpeg"/>
         <itunes:explicit>no</itunes:explicit>
         <itunes:duration>00:18:18</itunes:duration>
-    </item>
-    <item>
-        <title>12月12日 12時のニュース</title>
-        <description>・M-1審査員 博多大吉ら9人続投
-・日テレ「沸騰ワード10」来春終了
-・漫才師・宮川花子さん死去 72歳
-・マンション 地下DC稼働後に異変
-・減税控え 食品値上げ前倒しの動き
-・楽天証券の情報流出 集団訴訟へ
-・イスラエルに新政権 中東への影響
-・米露首脳 年末年始のウ停戦で一致
-・正気でない トランプ氏がFRB批判
-・「内密出産」指針 政府が改定検討
-・政治優先の防衛費増額 対米配慮
-・5年間の防衛費66兆3000億円 首相
-・女子大30年弱で3分の2 存在意義は
-・なでしこJ W杯の組み合わせ決定
-・私的訓練 小泉防衛相「強い怒り」</description>
-        <guid isPermaLink="false">2026-12-12-1200</guid>
-        <pubDate>Sat, 12 Dec 2026 12:00:00 +0900</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-12-1200.mp3" length="13197733" type="audio/mpeg"/>
-        <itunes:explicit>no</itunes:explicit>
-        <itunes:duration>00:18:19</itunes:duration>
     </item>
 </channel>
 </rss>
