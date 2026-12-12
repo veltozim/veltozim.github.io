@@ -8,7 +8,7 @@
     <link>https://veltozim.github.io/news/feed.xml</link>
     <atom:link href="https://veltozim.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 21:10:46 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 22:18:29 +0900</lastBuildDate>
     <itunes:author>ニュースまとめ</itunes:author>
     <itunes:summary>Yahoo!ニューストピックスから選んだニュースを、1時間ごとに自動でまとめて読み上げる個人用ポッドキャスト。</itunes:summary>
     <itunes:owner>
@@ -17,6 +17,51 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="News"/>
 
+    <item>
+        <title>12月12日 22時のニュース</title>
+        <description>・宮川花子さん死去 骨髄移植は拒否
+・M-1審査員 入替ゼロの狙いとは
+・LUNA SEA真矢をしのぶトリビュートライブ「真矢祭」横アリで開催 西川貴教、吉川晃司、大黒摩季、TAKURO＆HISASHI、ピエール中野ら集う
+・「映画クレヨンしんちゃん」新作が来年公開、カスカベ防衛隊が魔法の世界へ！監督は佐々木忍
+・OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える
+・国費で育ったAIスタートアップ、海外に買われたら成果はどこへ 支援元のNEDOに聞いた
+・JAL、モバイルバッテリーの持ち込み制限強化へ “容量上限引き下げ”判断の経緯
+・Detecting unreported random number generation in scientific papers
+・AI活用で浮いた時間、休憩・余暇に回らず 85％が別の仕事に デンマーク2.5万人対象、2025年の調査
+・Search smuggling: AI rigs its research to prove its point
+・“お詫び金2000円”の楽天証券、「テスト環境に本番データ」の原因は？ 初報から3週間後の初会見で語ったこと
+・A Statement from Cryptography Researchers
+・もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？
+・本離れでも 紀伊国屋書店なぜ好調
+・旅行業の倒産 前年の1.4倍に増加
+・米国産ジャガイモ病害 別型が発生
+・賃上げでも生活苦 見えない負担
+・イスラエルに新政権 中東への影響
+・Russia, Ukraine agree holiday ceasefire: Will it hold?
+・Nobel laureate Francis Halzen on turning Antarctic ice into a cosmic telescope
+・EU agrees 22nd sanctions package against Russia, targeting athletes and shipping
+・Senate passes funding bill to avert US government shutdown
+・EU's delayed budget showdown puts Ukraine support in 'limbo'
+・‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain
+・Avoiding the ‘F word’: Australia and Turkey dance around fossil fuels at COP31 summit
+・How strong is Hamas in Gaza after years of war?
+・政治優先の防衛費増額 対米配慮
+・日産婦学会 内密出産の法制化要望
+・医療費 3割負担へ段階的拡大案
+・臨時国会 参院自民の力不足あらわ
+・高市内閣の若者支持急落 JNN調査
+・介護崩壊 カメラに入居者からSOS
+・陸自再編案 4個方面隊14個師団に
+・暴行され選手報復 花園近鉄が謝罪
+・Trump’s Miami G20 is changing who gets a seat at the table – and on what terms
+・防衛力巡り 米中間で板挟みの日本
+・TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す</description>
+        <guid isPermaLink="false">2026-12-12-2200</guid>
+        <pubDate>Sat, 12 Dec 2026 22:00:00 +0900</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-12-2200.mp3" length="24136247" type="audio/mpeg"/>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:duration>00:33:31</itunes:duration>
+    </item>
     <item>
         <title>12月12日 21時のニュース</title>
         <description>・M-1審査員 入替ゼロの狙いとは
@@ -112,29 +157,6 @@
         <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-12-1849.mp3" length="9745494" type="audio/mpeg"/>
         <itunes:explicit>no</itunes:explicit>
         <itunes:duration>00:13:32</itunes:duration>
-    </item>
-    <item>
-        <title>12月12日 18時のニュース</title>
-        <description>・漫才師・宮川花子さん死去 72歳
-・M-1審査員 入替ゼロの狙いとは
-・宮川花子さん死去 骨髄移植は拒否
-・GPT-6.3 Astra
-・Dario Amodei wants to destroy open LLMs through the TRACE Act?
-・OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える
-・イスラエルに新政権 中東への影響
-・Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
-・Serbia live: Explosion at Serbia defence facility injures 700
-・「内密出産」指針 政府が改定検討
-・5年間の防衛費66兆3000億円 首相
-・政治優先の防衛費増額 対米配慮
-・MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead
-・パンチくん死ぬ 世界各国で速報
-・宮川花子さん死去 後輩芸人が追悼</description>
-        <guid isPermaLink="false">2026-12-12-1800</guid>
-        <pubDate>Sat, 12 Dec 2026 18:00:00 +0900</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-12-1800.mp3" length="9628570" type="audio/mpeg"/>
-        <itunes:explicit>no</itunes:explicit>
-        <itunes:duration>00:13:22</itunes:duration>
     </item>
 </channel>
 </rss>
