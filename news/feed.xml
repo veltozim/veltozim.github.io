@@ -8,7 +8,7 @@
     <link>https://veltozim.github.io/news/feed.xml</link>
     <atom:link href="https://veltozim.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 23:18:08 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:30:33 +0900</lastBuildDate>
     <itunes:author>ニュースまとめ</itunes:author>
     <itunes:summary>Yahoo!ニューストピックスから選んだニュースを、1時間ごとに自動でまとめて読み上げる個人用ポッドキャスト。</itunes:summary>
     <itunes:owner>
@@ -17,6 +17,51 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="News"/>
 
+    <item>
+        <title>12月13日 0時のニュース</title>
+        <description>・「M-1グランプリ2026」審査員が明らかに
+・宮川花子さん死去 骨髄移植は拒否
+・「映画クレヨンしんちゃん」新作が来年公開、カスカベ防衛隊が魔法の世界へ！監督は佐々木忍
+・OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える
+・“お詫び金2000円”の楽天証券、「テスト環境に本番データ」の原因は？ 初報から3週間後の初会見で語ったこと
+・A Statement from Cryptography Researchers
+・もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？
+・Search smuggling: AI rigs its research to prove its point
+・AI活用で浮いた時間、休憩・余暇に回らず 85％が別の仕事に デンマーク2.5万人対象、2025年の調査
+・国費で育ったAIスタートアップ、海外に買われたら成果はどこへ 支援元のNEDOに聞いた
+・JAL、モバイルバッテリーの持ち込み制限強化へ “容量上限引き下げ”判断の経緯
+・Portable Markdown – A PDF Alternative
+・賃上げでも生活苦 見えない負担
+・米国産ジャガイモ病害 別型が発生
+・旅行業の倒産 前年の1.4倍に増加
+・本離れでも 紀伊国屋書店なぜ好調
+・米露首脳 年末年始のウ停戦で一致
+・Nationalist gains in Germany and Spain embolden France's Le Pen and RN
+・Will new Israeli leader Gadi Eisenkot give the stalled Gaza peace process renewed life?
+・EU agrees 22nd sanctions package against Russia, targeting athletes and shipping
+・Ex-Catalan president renews independence call after returning to Spain from exile
+・EU's delayed budget showdown puts Ukraine support in 'limbo'
+・Trump is embracing crypto – an industry that undermines America’s diplomatic prowess
+・What does China want to achieve at Trump's G20 summit?
+・Trump’s Miami G20 is changing who gets a seat at the table – and on what terms
+・日産婦学会 内密出産の法制化要望
+・高市内閣の若者支持急落 JNN調査
+・政治優先の防衛費増額 対米配慮
+・医療費 3割負担へ段階的拡大案
+・防衛力巡り 米中間で板挟みの日本
+・臨時国会 参院自民の力不足あらわ
+・陸自再編案 4個方面隊14個師団に
+・117年稼働 世界遺産クレーン停止
+・被災小学校に断層 活断層の可能性
+・Xi-Putin-Trump summit was heavy on symbolism, light on substance – and not exactly a Yalta II
+・なにわ男子・大橋和也がフット後藤を研究、「人生を変えたコント」インタビュー公開
+・キヤノンフォトコン入賞作に“AI疑惑”→公式が否定する事態に 「中傷控えて」</description>
+        <guid isPermaLink="false">2026-12-13-0000</guid>
+        <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-13-0000.mp3" length="24808639" type="audio/mpeg"/>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:duration>00:34:27</itunes:duration>
+    </item>
     <item>
         <title>12月12日 23時のニュース</title>
         <description>・宮川花子さん死去 骨髄移植は拒否
@@ -155,29 +200,6 @@
         <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-12-2000.mp3" length="11305631" type="audio/mpeg"/>
         <itunes:explicit>no</itunes:explicit>
         <itunes:duration>00:15:42</itunes:duration>
-    </item>
-    <item>
-        <title>12月12日 19時のニュース</title>
-        <description>・M-1審査員 入替ゼロの狙いとは
-・宮川花子さん死去 骨髄移植は拒否
-・漫才師・宮川花子さん死去 72歳
-・“お詫び金2000円”の楽天証券、「テスト環境に本番データ」の原因は？ 初報から3週間後の初会見で語ったこと
-・OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える
-・国費で育ったAIスタートアップ、海外に買われたら成果はどこへ 支援元のNEDOに聞いた
-・減税控え 食品値上げ前倒しの動き
-・米露首脳 年末年始のウ停戦で一致
-・EU agrees 22nd sanctions package against Russia, targeting athletes and shipping
-・Trump is embracing crypto – an industry that undermines America’s diplomatic prowess
-・医療費 3割負担へ段階的拡大案
-・「内密出産」指針 政府が改定検討
-・Huge blast at a Serbian explosives factory causes fatalities and injures hundreds
-・臨時国会 参院自民の力不足あらわ
-・宮川花子さん死去 後輩芸人が追悼</description>
-        <guid isPermaLink="false">2026-12-12-1900</guid>
-        <pubDate>Sat, 12 Dec 2026 19:00:00 +0900</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-12-1900.mp3" length="10368671" type="audio/mpeg"/>
-        <itunes:explicit>no</itunes:explicit>
-        <itunes:duration>00:14:24</itunes:duration>
     </item>
 </channel>
 </rss>
