@@ -18,6 +18,15 @@
     <itunes:image href=""/>
 
     <item>
+        <title>backspace.fm 【日曜午後1時開始】ep684 - 2026年12月14日</title>
+        <description>配信者: backspace</description>
+        <link>https://www.youtube.com/@backspace</link>
+        <guid isPermaLink="false">12-14：backspace.fm 【日曜午後1時開始】ep684.m4a</guid>
+        <pubDate>Sun, 13 Dec 2026 11:14:44 +0000</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/backspace/12-14%EF%BC%9Abackspace.fm%20%E3%80%90%E6%97%A5%E6%9B%9C%E5%8D%88%E5%BE%8C1%E6%99%82%E9%96%8B%E5%A7%8B%E3%80%91ep684.m4a" length="89716300" type="audio/mp4"/>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
         <title>backspace.fm 【日曜午前10時開始】ep683 - 2026年12月06日</title>
         <description>配信者: backspace</description>
         <link>https://www.youtube.com/@backspace</link>
@@ -51,15 +60,6 @@
         <guid isPermaLink="false">11-16：久々のレギュラー三人会【日曜午後1時開始予定】ep680.m4a</guid>
         <pubDate>Sun, 15 Nov 2026 11:11:19 +0000</pubDate>
         <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/backspace/11-16%EF%BC%9A%E4%B9%85%E3%80%85%E3%81%AE%E3%83%AC%E3%82%AE%E3%83%A5%E3%83%A9%E3%83%BC%E4%B8%89%E4%BA%BA%E4%BC%9A%E3%80%90%E6%97%A5%E6%9B%9C%E5%8D%88%E5%BE%8C1%E6%99%82%E9%96%8B%E5%A7%8B%E4%BA%88%E5%AE%9A%E3%80%91ep680.m4a" length="95766069" type="audio/mp4"/>
-        <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-        <title>完Zen解説「Zen6とはどんなCPUなのか」ep680 - 2026年11月16日</title>
-        <description>配信者: backspace</description>
-        <link>https://www.youtube.com/@backspace</link>
-        <guid isPermaLink="false">11-16：完Zen解説「Zen6とはどんなCPUなのか」ep680.m4a</guid>
-        <pubDate>Wed, 18 Nov 2026 11:11:25 +0000</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/backspace/11-16%EF%BC%9A%E5%AE%8CZen%E8%A7%A3%E8%AA%AC%E3%80%8CZen6%E3%81%A8%E3%81%AF%E3%81%A9%E3%82%93%E3%81%AACPU%E3%81%AA%E3%81%AE%E3%81%8B%E3%80%8Dep680.m4a" length="95774079" type="audio/mp4"/>
         <itunes:explicit>no</itunes:explicit>
     </item>
 </channel>
