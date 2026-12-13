@@ -8,7 +8,7 @@
     <link>https://veltozim.github.io/news/feed.xml</link>
     <atom:link href="https://veltozim.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 10:48:17 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:51:11 +0900</lastBuildDate>
     <itunes:author>ニュースまとめ</itunes:author>
     <itunes:summary>Yahoo!ニューストピックスから選んだニュースを、1時間ごとに自動でまとめて読み上げる個人用ポッドキャスト。</itunes:summary>
     <itunes:owner>
@@ -18,7 +18,7 @@
     <itunes:category text="News"/>
 
     <item>
-        <title>12月13日 10時のニュース</title>
+        <title>12月13日 10時のニュース (修正2)</title>
         <description>■ 芸能
 ・《ふっくら近影が拡散》中居正広 “復帰説”を完全否定も…芸能界に「未練ある」と囁かれるワケ (00:26)
 ・フジテレビ、春高バレー出場チームの「INMU KING」ダンスを公開も即削除“発祥”はアダルト作品、有名人“標的”で問題視 (01:20)
@@ -94,7 +94,7 @@
 ・ガザで空爆死の母親から赤ちゃんを救出 (41:15)</description>
         <guid isPermaLink="false">2026-12-13-1000</guid>
         <pubDate>Sun, 13 Dec 2026 10:00:00 +0900</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-13-1000.mp3" length="30235477" type="audio/mpeg"/>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-13-1000-r2.mp3" length="30235477" type="audio/mpeg"/>
         <itunes:explicit>no</itunes:explicit>
         <itunes:duration>00:41:59</itunes:duration>
     </item>
