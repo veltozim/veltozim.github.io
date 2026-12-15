@@ -6,8 +6,15 @@
     <description>tokyospeakeasy の音声Podcast (FMT)</description>
     <language>ja</language>
     <itunes:category text="News"/>
-    <lastBuildDate>Mon, 14 Dec 2026 18:01:48 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:02:24 -0000</lastBuildDate>
     
+    <item>
+      <title>tokyospeakeasy - 2026年12月16日 (村上隆＆平野紫耀)</title>
+      <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/tokyospeakeasy2/20261216_tokyospeakeasy_%E6%9D%91%E4%B8%8A%E9%9A%86%EF%BC%86%E5%B9%B3%E9%87%8E%E7%B4%AB%E8%80%80.aac" length="22190649" type="audio/aac" />
+      <guid isPermaLink="false">20261216_tokyospeakeasy_村上隆＆平野紫耀.aac</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 -0000</pubDate>
+      <itunes:duration>01:00:00</itunes:duration>
+    </item>
     <item>
       <title>tokyospeakeasy - 2026年12月15日 (丸山隆平＆沢尻エリカ)</title>
       <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/tokyospeakeasy2/20261215_tokyospeakeasy_%E4%B8%B8%E5%B1%B1%E9%9A%86%E5%B9%B3%EF%BC%86%E6%B2%A2%E5%B0%BB%E3%82%A8%E3%83%AA%E3%82%AB.aac" length="22190708" type="audio/aac" />
