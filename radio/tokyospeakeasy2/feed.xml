@@ -6,8 +6,15 @@
     <description>tokyospeakeasy の音声Podcast (FMT)</description>
     <language>ja</language>
     <itunes:category text="News"/>
-    <lastBuildDate>Wed, 16 Dec 2026 18:02:08 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:02:07 -0000</lastBuildDate>
     
+    <item>
+      <title>tokyospeakeasy - 2026年12月18日 (秋元康＆藤井フミヤ)</title>
+      <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/tokyospeakeasy2/20261218_tokyospeakeasy_%E7%A7%8B%E5%85%83%E5%BA%B7%EF%BC%86%E8%97%A4%E4%BA%95%E3%83%95%E3%83%9F%E3%83%A4.aac" length="22190606" type="audio/aac" />
+      <guid isPermaLink="false">20261218_tokyospeakeasy_秋元康＆藤井フミヤ.aac</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 -0000</pubDate>
+      <itunes:duration>01:00:00</itunes:duration>
+    </item>
     <item>
       <title>tokyospeakeasy - 2026年12月17日 (堀江貴文＆宮迫博之)</title>
       <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/tokyospeakeasy2/20261217_tokyospeakeasy_%E5%A0%80%E6%B1%9F%E8%B2%B4%E6%96%87%EF%BC%86%E5%AE%AE%E8%BF%AB%E5%8D%9A%E4%B9%8B.aac" length="22190624" type="audio/aac" />
@@ -132,13 +139,6 @@
       <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/tokyospeakeasy2/20261118_tokyospeakeasy_%E3%81%AF%E3%81%97%E3%81%AE%E3%81%88%E3%81%BF%EF%BC%86%E5%AE%89%E3%82%81%E3%81%90%E3%81%BF.aac" length="22190649" type="audio/aac" />
       <guid isPermaLink="false">20261118_tokyospeakeasy_はしのえみ＆安めぐみ.aac</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 -0000</pubDate>
-      <itunes:duration>01:00:00</itunes:duration>
-    </item>
-    <item>
-      <title>tokyospeakeasy - 2026年11月17日 (中丸雄一＆松田ゆう姫)</title>
-      <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/tokyospeakeasy2/20261117_tokyospeakeasy_%E4%B8%AD%E4%B8%B8%E9%9B%84%E4%B8%80%EF%BC%86%E6%9D%BE%E7%94%B0%E3%82%86%E3%81%86%E5%A7%AB.aac" length="22190587" type="audio/aac" />
-      <guid isPermaLink="false">20261117_tokyospeakeasy_中丸雄一＆松田ゆう姫.aac</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 -0000</pubDate>
       <itunes:duration>01:00:00</itunes:duration>
     </item>
   </channel>
