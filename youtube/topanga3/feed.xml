@@ -18,6 +18,15 @@
     <itunes:image href=""/>
 
     <item>
+        <title>TOPANGA TV 728 SFL全節終了！ - 2026年12月17日</title>
+        <description>配信者: トパンガ</description>
+        <link>https://www.youtube.com/@topanga3</link>
+        <guid isPermaLink="false">12-17：TOPANGA TV 728 SFL全節終了！.m4a</guid>
+        <pubDate>Thu, 17 Dec 2026 11:04:47 +0000</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/topanga3/12-17%EF%BC%9ATOPANGA%20TV%20728%20SFL%E5%85%A8%E7%AF%80%E7%B5%82%E4%BA%86%EF%BC%81.m4a" length="86909859" type="audio/mp4"/>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
         <title>勝ちたがりTV668 勝ちたがり毛～腕トナメLCQ！ - 2026年12月16日</title>
         <description>配信者: トパンガ</description>
         <link>https://www.youtube.com/@topanga3</link>
@@ -51,15 +60,6 @@
         <guid isPermaLink="false">12-10：TOPANGA TV 727 SFL第10節進行中！.m4a</guid>
         <pubDate>Wed, 09 Dec 2026 13:05:48 +0000</pubDate>
         <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/topanga3/12-10%EF%BC%9ATOPANGA%20TV%20727%20SFL%E7%AC%AC10%E7%AF%80%E9%80%B2%E8%A1%8C%E4%B8%AD%EF%BC%81.m4a" length="66114201" type="audio/mp4"/>
-        <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-        <title>勝ちたがりTV667 SFL第10節進行中！ - 2026年12月10日</title>
-        <description>配信者: トパンガ</description>
-        <link>https://www.youtube.com/@topanga3</link>
-        <guid isPermaLink="false">12-10：勝ちたがりTV667 SFL第10節進行中！.m4a</guid>
-        <pubDate>Wed, 09 Dec 2026 20:07:23 +0000</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/topanga3/12-10%EF%BC%9A%E5%8B%9D%E3%81%A1%E3%81%9F%E3%81%8C%E3%82%8ATV667%20SFL%E7%AC%AC10%E7%AF%80%E9%80%B2%E8%A1%8C%E4%B8%AD%EF%BC%81.m4a" length="68576338" type="audio/mp4"/>
         <itunes:explicit>no</itunes:explicit>
     </item>
 </channel>
