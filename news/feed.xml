@@ -8,7 +8,7 @@
     <link>https://veltozim.github.io/news/feed.xml</link>
     <atom:link href="https://veltozim.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 22:42:11 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:42:33 +0900</lastBuildDate>
     <itunes:author>ニュースまとめ</itunes:author>
     <itunes:summary>選んだニュースを1日4回、ジャンルのまとまりごとに自動で読み上げる個人用ポッドキャスト。</itunes:summary>
     <itunes:owner>
@@ -17,6 +17,42 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="News"/>
 
+    <item>
+        <title>12/20 06:00 テクノロジー・科学</title>
+        <description><![CDATA[<p>■ テクノロジー<br />・AI利用料が増大 企業の悩みの種に (00:00:00)<br />・攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中 AWS侵入実験で判明した“ゲームのおとり”の効き目 (00:00:56)<br />・3dfxに何が起きたのか (00:02:01)<br />・えきねっとに不正アクセス、「JRE ID」1万3336人分漏えい ロッカー予約サイトからも1694人分 (00:02:56)<br />・Claude利用を禁じるMITライセンス派生版 (00:03:45)<br />・「国産AI開発プロジェクト」初の成果、Noetra LLM2種類を無償提供、非商用・国内組織限定で (00:04:32)<br />・AI研究に関する安全対策の拡充 (00:05:38)<br />・AIは相場を読み、賭け、稼げるのか？ ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界 (00:06:56)<br />・GitLabが耐量子SSH鍵に対応 (00:08:00)</p><p>■ 科学<br />・ダークマターを欠いた銀河の列で“例外”を発見 「LEDA 4014647」は衝突の生き残りか？ (00:09:14)<br />・ドブネズミを根絶 小笠原・平島 (00:10:33)<br />・ウミガメの子どもの「心電図」は…最新の研究が見据える温暖化の脅威 (00:11:31)<br />・JAXAの火星衛星探査機「MMX」が目指す火星を初めて撮影 NHKと共同開発したカメラで (00:12:30)<br />・魚なぜDHA豊富 甲南大など研究 (00:13:32)<br />・次世代クロック「原子核時計」とは？ 理論上のずれ、数千億年に1秒 (00:14:37)<br />・北海道沖地震で発表「後発地震注意情報」とは 今年4月に続き3回目 (00:15:25)<br />・はしか流行で農村の未接種者を責めても解決しない (00:16:27)<br />・AIと数学、今年の最重要成果 難問を証明、人の意義問う 米科学誌 (00:17:45)<br />・太平洋のエルニーニョはなぜ豪の干ばつを招くか (00:18:49)<br />・ゲノム監視で院内感染を早期発見、ピッツバーグの取り組み (00:20:00)</p>]]></description>
+        <guid isPermaLink="false">2026-12-20-0600-tech_science</guid>
+        <pubDate>Sun, 20 Dec 2026 06:00:00 +0900</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-20-0600-tech_science.mp3" length="15259039" type="audio/mpeg"/>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:duration>00:21:11</itunes:duration>
+    </item>
+    <item>
+        <title>12/20 06:00 国際</title>
+        <description><![CDATA[<p>■ 国際<br />・コンゴのエボラ調査、人々の知識と信頼先を探る (00:00:00)<br />・偽の求人で東南アジア人をロシア前線へ (00:01:19)<br />・ルーマニア、領海で貨物船3隻がロシアに攻撃されたと非難 (00:01:51)<br />・サラ・ドゥテルテ副大統領罷免がフィリピン政治に与える影響 (00:03:15)<br />・ナイジェリア激戦州カノ、1月選挙前に支持が分裂 (00:04:22)<br />・クリスマスはなぜ12月25日なのか (00:05:30)<br />・ウクライナの記者、政府との緊張で徴兵リスク (00:06:28)<br />・オルバン政権下で国家監視網、機密解除報告書で判明 (00:06:53)<br />・米の食料支援削減、首都の慈善団体が対応に苦慮 (00:07:59)<br />・系外衛星3つの検出主張、確認には慎重な検証が必要 (00:09:08)<br />・米中ロ首脳会談は象徴ばかりで中身は乏しい (00:10:20)<br />・安保3文書改定 米露など各国反応 (00:11:37)<br />・17世紀、清教徒は13年間イングランドでクリスマスを廃止した (00:12:38)<br />・トランプ氏の暗号資産推進は米外交力を損なう (00:13:49)<br />・プーチン氏の苦難戦略は効かず、ウクライナ世論調査が示す (00:14:53)</p>]]></description>
+        <guid isPermaLink="false">2026-12-20-0600-world</guid>
+        <pubDate>Sun, 20 Dec 2026 05:59:00 +0900</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-20-0600-world.mp3" length="11404875" type="audio/mpeg"/>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:duration>00:15:50</itunes:duration>
+    </item>
+    <item>
+        <title>12/20 06:00 経済・国内</title>
+        <description><![CDATA[<p>■ 経済<br />・全トヨタ労連 7年ぶりに具体的なベア要求水準示す方針案 (00:00:00)<br />・東京と地方の「税の偏在是正」 固定資産税先送り、都庁内「勝った」 (00:00:18)<br />・米商務省、日本企業3社を輸出規制対象に AI半導体の流出に関与か (00:01:05)<br />・【詳報】日銀1.5%利上げ 18日配信記事の要約とリンクはこちら (00:02:05)<br />・三菱重工社長、防衛費66兆円に対し「当社に急激な変化ない」 原子力潜水艦への対応方針は？ (00:03:21)<br />・「トーハン」書籍通販サイト 会員約300万人の情報漏えい可能性 (00:04:08)<br />・デロイト「豊洲」新オフィスに注力も「出社回帰ではない」――では、何が目的？ (00:04:22)<br />・早くも種まき、コメの生産現場に広がる新たな技術 担い手不足背景に (00:05:08)<br />・冷蔵庫部品基準値超 最大2230万台 (00:05:49)<br />・「ウマ娘」2週間で緊急AWS移行、間に合うのか？ 見えてきたシステム移行の難しさ (00:07:03)</p><p>■ 国内<br />・容疑者が生成AIでねつ造の証拠を提出か 検察庁捜査の脱税事件 (00:08:11)<br />・福島の除染土 秋田市の国の出先機関で再生利用の工事 (00:08:30)<br />・安保3文書改定と重なった私的「訓練」事件 防衛省に広がる危機感 (00:08:45)<br />・インフラ輸出戦略を改定へ“2030年の受注額目標を50兆円に” (00:09:34)<br />・定数削減「環境整備は与党の責任」 玉木氏、首相出席の予算委要求 (00:09:51)<br />・「家族じまい」相談 年末増加の訳 (00:10:41)<br />・「能動的サイバー防御」法改正を見据え有識者会議で議論開始へ (00:11:50)<br />・人材難の地方農業、支えるインドネシアの若者 技能高めて正社員にも (00:12:07)<br />・蓮池薫さん講演「拉致問題を風化させない」世論の後押し求める (00:13:04)<br />・自民 国会改革作業チーム 総理大臣の国会出席などで提言骨子案 (00:13:22)</p>]]></description>
+        <guid isPermaLink="false">2026-12-20-0600-economy_domestic</guid>
+        <pubDate>Sun, 20 Dec 2026 05:58:00 +0900</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-20-0600-economy_domestic.mp3" length="9825774" type="audio/mpeg"/>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:duration>00:13:38</itunes:duration>
+    </item>
+    <item>
+        <title>12/20 06:00 天気・芸能・ランダム</title>
+        <description><![CDATA[<p>■ 芸能<br />・決勝直前！「M-1グランプリ2026」ファイナリストを最終確認しよう (00:00:32)<br />・流れ星☆たきうえ、元妻との「名誉毀損」裁判結果を報告…元妻に「慰謝料33万円」支払い命令、泥沼訴訟に集まる同情 (00:01:41)<br />・芸人の“株価”がネタ中に変動する「お笑い証券取引所」再び、今回もウエストランド井口が見届ける (00:02:48)<br />・飯島直子、社長が持ち逃げ…“どん底”を支えた浜田雅功からのメール (00:03:32)<br />・「パチパチパンチ」はなぜ笑えたのか…放送作家が見た「島木譲二さん」のひたむきな人柄と愛嬌 「ギャグを変えたい」と相談されたことも (00:04:36)<br />・《命日翌日にライブ開催》神田沙也加さんとの騒動を「しょうがない」と開き直り…逝去から5年も “罵倒元恋人”が立て続ける波風 (00:05:23)<br />・『ヒルナンデス!』限定品が残っていたら「萎える」繰り返される店への“失礼ロケ”に視聴者うんざり (00:06:43)<br />・「キングオブコント」ファイナリスト芸人が尺気にせずのびのび長尺ネタ (00:07:50)<br />・人力舎が逆転首位！ ザ・マミィが“最も面白い芸人”『8社対抗ネタバトル「バチ×バチ」』2nd Roundレポート (00:08:46)<br />・河合郁人 契約解除の余波広がる (00:09:46)</p><p>■ ランダム枠<br />・国連は新事務総長を決められず、次に何が起きるか (00:11:10)<br />・1Password、不正アクセスの調査結果を公表 偽の採用面接が発端、保管庫の流出なし (00:12:51)<br />・COP31で豪とトルコが化石燃料への言及を避ける (00:14:11)<br />・Muse Glimmer 1.5公開 (00:15:36)<br />・エルニーニョの夏、猛暑や停電への備え (00:16:21)<br />・《絵柄が意味深な“芸能人タトゥー”》国際派女優は「誕生花」、元“旧ジャニ”アイドルは「メンバー愛」【2026年前編】 (00:17:33)<br />・三田国際大学、全授業英語・全員留学の東京キャンパス構想を発表 世界で学び、自ら考え、行動する人材の育成へ (00:18:28)<br />・自衛隊員死亡の「私的訓練」事件で逮捕、容疑者は「写真ばかり撮っていた」“元指導者”が「強い怒りを覚える」 (00:19:27)<br />・ニデック 冷蔵庫製氷機向け一部部品 法律の基準値超の化学物質 (00:20:35)<br />・政府 安保3文書決定 理解得ながら防衛力整備の考え (00:20:50)</p>]]></description>
+        <guid isPermaLink="false">2026-12-20-0600-mix</guid>
+        <pubDate>Sun, 20 Dec 2026 05:57:00 +0900</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-20-0600-mix.mp3" length="15246446" type="audio/mpeg"/>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:duration>00:21:10</itunes:duration>
+    </item>
     <item>
         <title>12/19 23:00 テクノロジー・科学</title>
         <description><![CDATA[<p>■ テクノロジー<br />・CockroachDB新版がクローズドソースに (00:00:00)<br />・「すべて拒否」でも追跡が止まらない人気サイト (00:00:47)<br />・AI利用料が増大 企業の悩みの種に (00:01:46)<br />・攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中 AWS侵入実験で判明した“ゲームのおとり”の効き目 (00:02:42)<br />・AI研究の安全対策を拡大 (00:03:45)<br />・「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に 従量課金で (00:05:33)<br />・Anthropic開発の言語Rattle (00:06:15)<br />・えきねっとに不正アクセス、「JRE ID」1万3336人分漏えい ロッカー予約サイトからも1694人分 (00:06:58)<br />・Anna's Archive Torrent Swarm Triage (00:07:44)<br />・「国産AI開発プロジェクト」初の成果、Noetra LLM2種類を無償提供、非商用・国内組織限定で (00:08:06)</p><p>■ 科学<br />・AIと数学、今年の最重要成果 難問を証明、人の意義問う 米科学誌 (00:09:13)<br />・ダークマターを欠いた銀河の列で“例外”を発見 「LEDA 4014647」は衝突の生き残りか？ (00:10:16)<br />・JAXAの火星衛星探査機「MMX」が目指す火星を初めて撮影 NHKと共同開発したカメラで (00:11:35)<br />・ウミガメの子どもの「心電図」は…最新の研究が見据える温暖化の脅威 (00:12:36)<br />・次世代クロック「原子核時計」とは？ 理論上のずれ、数千億年に1秒 (00:13:35)<br />・グレートバリアリーフ、猛暑と白化が再来か (00:14:23)<br />・北海道沖地震で発表「後発地震注意情報」とは 今年4月に続き3回目 (00:15:22)<br />・ゲノム監視で院内感染を早期発見 (00:16:24)<br />・豪州の鳥インフルは終息したのか (00:17:31)<br />・魚なぜDHA豊富 甲南大など研究 (00:18:41)<br />・太平洋のエルニーニョがなぜ豪の干ばつを招くか (00:19:47)</p>]]></description>
@@ -52,42 +88,6 @@
         <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-19-2300-mix.mp3" length="14748205" type="audio/mpeg"/>
         <itunes:explicit>no</itunes:explicit>
         <itunes:duration>00:20:28</itunes:duration>
-    </item>
-    <item>
-        <title>12/19 18:00 テクノロジー・科学</title>
-        <description><![CDATA[<p>■ テクノロジー<br />・コックローチDBの新版、クローズドソースに (00:00:00)<br />・レディス、GitHub侵害を認める 署名鍵に被害 (00:00:47)<br />・EUがTikTokに巨額制裁金3300億円 (00:01:39)<br />・ドンキの電子マネー「majica」に不正アクセス、顧客情報約75万件漏えい クレカ番号や銀行口座番号、パスポート番号も (00:02:36)<br />・libjpeg-turboの今後 (00:03:42)<br />・「国産AI開発プロジェクト」初の成果、Noetra LLM2種類を無償提供、非商用・国内組織限定で (00:04:43)<br />・写真管理イミッチ、v4.0公開 (00:05:50)<br />・えきねっとに不正アクセス、「JRE ID」1万3336人分漏えい ロッカー予約サイトからも1694人分 (00:06:43)<br />・アンナのアーカイブ、トレントの選別作業 (00:07:28)<br />・「Yahoo! JAPAN ID」新規登録時のLINEアカウント連携「必須ではない」 LINEヤフーが告知を修正【更新】 (00:07:51)</p><p>■ 科学<br />・ウミガメの子どもの「心電図」は…最新の研究が見据える温暖化の脅威 (00:08:28)<br />・ダークマターを欠いた銀河の列で“例外”を発見 「LEDA 4014647」は衝突の生き残りか？ (00:09:28)<br />・北海道沖地震で発表「後発地震注意情報」とは 今年4月に続き3回目 (00:10:46)<br />・魚なぜDHA豊富 甲南大など研究 (00:11:48)<br />・Heat with reach: how, exactly, can an El Niño in the Pacific Ocean drive drought in Australia? (00:12:54)<br />・ドブネズミを根絶 小笠原・平島 (00:14:05)<br />・AIと数学、今年の最重要成果 難問を証明、人の意義問う 米科学誌 (00:14:59)<br />・次世代クロック「原子核時計」とは？ 理論上のずれ、数千億年に1秒 (00:16:02)<br />・Why blaming unvaccinated rural communities for the measles outbreak misses the problem – and maybe even the solution (00:16:49)<br />・空気中CO2からプラ合成 技術開発 (00:17:46)<br />・How Pittsburgh scientists are helping hospitals catch infections before they spread (00:18:27)<br />・星を宿しつつある小さな暗黒星雲 ハッブル宇宙望遠鏡が観測した「北のコールサック」の一角 (00:19:35)</p>]]></description>
-        <guid isPermaLink="false">2026-12-19-1800-tech_science</guid>
-        <pubDate>Sat, 19 Dec 2026 18:00:00 +0900</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-19-1800-tech_science.mp3" length="14887431" type="audio/mpeg"/>
-        <itunes:explicit>no</itunes:explicit>
-        <itunes:duration>00:20:40</itunes:duration>
-    </item>
-    <item>
-        <title>12/19 18:00 国際</title>
-        <description><![CDATA[<p>■ 国際<br />・サラ・ドゥテルテ氏罷免、比政治への影響 (00:00:00)<br />・中国車販売禁止へ 米議会を通過 (00:01:06)<br />・チリ放火の消防士ら、最長38年の禁錮 (00:01:55)<br />・Putin hopes hardship will force Ukrainians to sue for peace – polling suggests it won’t work (00:02:55)<br />・ホワイトハウス、議会回避と批判 イスラエルへ60億ドル武器売却 (00:03:50)<br />・バーナム英首相、成長を語れるか 英紙の論評 (00:04:56)<br />・オルバン政権、ハンガリーで国家監視網を構築 (00:05:16)<br />・カンヌ市長リスナール氏、仏大統領選を揺さぶる (00:06:25)<br />・Une nouvelle machine du Cern pourrait percer les secrets de l’électron (00:07:27)<br />・ニジェール追放のアラブ系遊牧民数千人、ナイジェリアへ避難 (00:08:43)<br />・Les jeunes plébiscitent LFI : clash familial en vue ? (00:09:08)<br />・Marine Le Pen sera-t-elle empêchée par son pourvoi en cassation ? (00:10:19)<br />・Yemen’s Houthis are bringing their war to Saudi Arabia – and reframing the narrative of being an Iranian proxy (00:11:13)<br />・Trump is embracing crypto – an industry that undermines America’s diplomatic prowess (00:12:30)<br />・Xi-Putin-Trump summit was heavy on symbolism, light on substance – and not exactly a Yalta II (00:13:34)<br />・The UN can’t agree on a new secretary-general. What happens now? (00:14:51)</p>]]></description>
-        <guid isPermaLink="false">2026-12-19-1800-world</guid>
-        <pubDate>Sat, 19 Dec 2026 17:59:00 +0900</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-19-1800-world.mp3" length="11430184" type="audio/mpeg"/>
-        <itunes:explicit>no</itunes:explicit>
-        <itunes:duration>00:15:52</itunes:duration>
-    </item>
-    <item>
-        <title>12/19 18:00 経済・国内</title>
-        <description><![CDATA[<p>■ 経済<br />・全トヨタ労連 7年ぶりに具体的なベア要求水準示す方針案 (00:00:00)<br />・日本は「世界のデータセンター置き場」として勝てる？ カギは「半導体と電力」 (00:00:18)<br />・東京と地方の「税の偏在是正」 固定資産税先送り、都庁内「勝った」 (00:01:14)<br />・米商務省、日本企業3社を輸出規制対象に AI半導体の流出に関与か (00:02:01)<br />・【詳報】日銀1.5%利上げ 18日配信記事の要約とリンクはこちら (00:03:01)<br />・早くも種まき、コメの生産現場に広がる新たな技術 担い手不足背景に (00:04:17)<br />・デロイト「豊洲」新オフィスに注力も「出社回帰ではない」――では、何が目的？ (00:04:58)<br />・「当日欠勤OK」「1日1時間から勤務」――東大阪市の物流倉庫では、なぜ“柔軟すぎる“働き方が許されるのか (00:05:44)<br />・カバヤ食品 全商品の出荷停止 (00:06:57)<br />・札幌ドームへ、清田へ 市営地下鉄の延伸を求める声 建設費は巨額に (00:07:33)</p><p>■ 国内<br />・定数削減法案審議入りメド立たず 与野党駆け引き活発に (00:08:30)<br />・「能動的サイバー防御」法改正を見据え有識者会議で議論開始へ (00:08:47)<br />・介護報酬 実質5%台に引き上げへ (00:09:05)<br />・警視庁が67年ぶりに警察署再編へ (00:10:00)<br />・「防衛と経済の好循環」目指し政策転換 防衛産業基盤戦略、初の策定 (00:10:22)<br />・安保3文書改定と重なった私的「訓練」事件 防衛省に広がる危機感 (00:11:32)<br />・高市首相の持論「非核三原則の見直し」は見送り 自民内から異論噴出 (00:12:27)<br />・福島の除染土 秋田市の国の出先機関で再生利用の工事 (00:13:28)<br />・県連は現職、本部は新顔 愛知知事選の推薦めぐり自民分裂の可能性 (00:13:43)<br />・インフラ輸出戦略を改定へ“2030年の受注額目標を50兆円に” (00:14:47)</p>]]></description>
-        <guid isPermaLink="false">2026-12-19-1800-economy_domestic</guid>
-        <pubDate>Sat, 19 Dec 2026 17:58:00 +0900</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-19-1800-economy_domestic.mp3" length="10891528" type="audio/mpeg"/>
-        <itunes:explicit>no</itunes:explicit>
-        <itunes:duration>00:15:07</itunes:duration>
-    </item>
-    <item>
-        <title>12/19 18:00 天気・芸能・ランダム</title>
-        <description><![CDATA[<p>■ 芸能<br />・アインシュタイン「M-1」ラストイヤーで初の決勝戦進出 これまでの中では一番納得できた (00:00:35)<br />・我が家・杉山「重大なコンプラ違反」で契約解除…STARTO社・河合郁人に続く説明なき“クビ”に広がる憶測 (00:01:43)<br />・「キングオブコント」ファイナリスト芸人が尺気にせずのびのび長尺ネタ (00:02:55)<br />・河合郁人 契約解除の余波広がる (00:03:51)<br />・GACKTがぶちまける「こんな理不尽な番組があるか！！」 (00:05:15)<br />・《命日翌日にライブ開催》神田沙也加さんとの騒動を「しょうがない」と開き直り…逝去から5年も “罵倒元恋人”が立て続ける波風 (00:06:20)<br />・『紅白歌合戦』歌唱曲発表も2026年の楽曲は“半数以下”に「今年の活躍」選考基準と矛盾抱く視聴者の声 (00:07:40)<br />・三吉彩花 タトゥーへの賛否に理解 (00:08:51)</p><p>■ ランダム枠<br />・ゼレンスキー氏「祝日停戦は恒久停戦の好機」 (00:09:59)<br />・Benin’s progressive abortion law has improved safety and visibility, but barriers still limit access (00:10:46)<br />・AI研究に関する安全対策の拡大 (00:12:18)<br />・ファミマ 印刷情報36万件漏えいか (00:14:05)<br />・ガソリン平均価格の目標、春先まで175円で据え置き (00:14:53)<br />・ニデック 冷蔵庫製氷機向け一部部品 法律の基準値超の化学物質 (00:15:30)<br />・日銀 ことし3回目の利上げ 今後の利上げは難しい判断 (00:15:48)<br />・ウクライナ、クリミア橋を攻撃とロシア側官僚 (00:16:03)<br />・「身内こそ厳しく対応して」『ゴゴスマ』河合郁人の出演見送りへ“詳細説明なし”姿勢に視聴者から批判の声 (00:16:24)<br />・濱田祐太郎の「オールナイトニッポン0」東野幸治がアシスタント、「ミュージックソン」内で (00:17:25)</p>]]></description>
-        <guid isPermaLink="false">2026-12-19-1800-mix</guid>
-        <pubDate>Sat, 19 Dec 2026 17:57:00 +0900</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-19-1800-mix.mp3" length="13353366" type="audio/mpeg"/>
-        <itunes:explicit>no</itunes:explicit>
-        <itunes:duration>00:18:32</itunes:duration>
     </item>
 </channel>
 </rss>
