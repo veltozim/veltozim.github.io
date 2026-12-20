@@ -18,6 +18,15 @@
     <itunes:image href=""/>
 
     <item>
+        <title>松尾さんスカイダイブについて熱弁する（仮） ep685 - 2026年12月21日</title>
+        <description>配信者: backspace</description>
+        <link>https://www.youtube.com/@backspace</link>
+        <guid isPermaLink="false">12-21：松尾さんスカイダイブについて熱弁する（仮） ep685.m4a</guid>
+        <pubDate>Sun, 20 Dec 2026 11:10:11 +0000</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/backspace/12-21%EF%BC%9A%E6%9D%BE%E5%B0%BE%E3%81%95%E3%82%93%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%80%E3%82%A4%E3%83%96%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E7%86%B1%E5%BC%81%E3%81%99%E3%82%8B%EF%BC%88%E4%BB%AE%EF%BC%89%20ep685.m4a" length="93416845" type="audio/mp4"/>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
         <title>backspace.fm 【日曜午後1時開始】ep684 - 2026年12月14日</title>
         <description>配信者: backspace</description>
         <link>https://www.youtube.com/@backspace</link>
@@ -51,15 +60,6 @@
         <guid isPermaLink="false">11-23：Intel Arc B70のAI活用実験と、2枚目のGPUの使い道 ep681.m4a</guid>
         <pubDate>Sun, 22 Nov 2026 11:10:45 +0000</pubDate>
         <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/backspace/11-23%EF%BC%9AIntel%20Arc%20B70%E3%81%AEAI%E6%B4%BB%E7%94%A8%E5%AE%9F%E9%A8%93%E3%81%A8%E3%80%812%E6%9E%9A%E7%9B%AE%E3%81%AEGPU%E3%81%AE%E4%BD%BF%E3%81%84%E9%81%93%20ep681.m4a" length="105584978" type="audio/mp4"/>
-        <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-        <title>久々のレギュラー三人会【日曜午後1時開始予定】ep680 - 2026年11月16日</title>
-        <description>配信者: backspace</description>
-        <link>https://www.youtube.com/@backspace</link>
-        <guid isPermaLink="false">11-16：久々のレギュラー三人会【日曜午後1時開始予定】ep680.m4a</guid>
-        <pubDate>Sun, 15 Nov 2026 11:11:19 +0000</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/backspace/11-16%EF%BC%9A%E4%B9%85%E3%80%85%E3%81%AE%E3%83%AC%E3%82%AE%E3%83%A5%E3%83%A9%E3%83%BC%E4%B8%89%E4%BA%BA%E4%BC%9A%E3%80%90%E6%97%A5%E6%9B%9C%E5%8D%88%E5%BE%8C1%E6%99%82%E9%96%8B%E5%A7%8B%E4%BA%88%E5%AE%9A%E3%80%91ep680.m4a" length="95766069" type="audio/mp4"/>
         <itunes:explicit>no</itunes:explicit>
     </item>
 </channel>
