@@ -6,8 +6,15 @@
     <description>京都FLAG_RADIO の音声Podcast (ALPHA-STATION)</description>
     <language>ja</language>
     <itunes:category text="News"/>
-    <lastBuildDate>Mon, 21 Dec 2026 18:03:08 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:01:53 -0000</lastBuildDate>
     
+    <item>
+      <title>京都FLAG_RADIO - 2026年12月22日</title>
+      <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/FLAG_RADIO/20261222_%E4%BA%AC%E9%83%BDFLAG_RADIO.aac" length="22190675" type="audio/aac" />
+      <guid isPermaLink="false">20261222_京都FLAG_RADIO.aac</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 -0000</pubDate>
+      <itunes:duration>01:00:00</itunes:duration>
+    </item>
     <item>
       <title>京都FLAG_RADIO - 2026年12月15日</title>
       <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/FLAG_RADIO/20261215_%E4%BA%AC%E9%83%BDFLAG_RADIO.aac" length="22189423" type="audio/aac" />
