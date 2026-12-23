@@ -6,8 +6,15 @@
     <description>アトロク の音声Podcast (TBS)</description>
     <language>ja</language>
     <itunes:category text="News"/>
-    <lastBuildDate>Tue, 22 Dec 2026 18:01:55 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:01:33 -0000</lastBuildDate>
     
+    <item>
+      <title>アトロク - 2026年12月23日 (アトロク)</title>
+      <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/aftersix/20261223_%E3%82%A2%E3%83%88%E3%83%AD%E3%82%AF.aac" length="44381250" type="audio/aac" />
+      <guid isPermaLink="false">20261223_アトロク.aac</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 -0000</pubDate>
+      <itunes:duration>02:00:00</itunes:duration>
+    </item>
     <item>
       <title>アトロク - 2026年12月22日 (アトロク)</title>
       <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/aftersix/20261222_%E3%82%A2%E3%83%88%E3%83%AD%E3%82%AF.aac" length="44381250" type="audio/aac" />
@@ -139,13 +146,6 @@
       <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/aftersix/20261119_%E6%98%A0%E7%94%BB%E3%80%8E%E3%82%B4%E3%82%B8%E3%83%A9%20-0.0%E3%80%8F%E8%A9%95%E8%AB%96.aac" length="44381250" type="audio/aac" />
       <guid isPermaLink="false">20261119_映画『ゴジラ -0.0』評論.aac</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 -0000</pubDate>
-      <itunes:duration>02:00:00</itunes:duration>
-    </item>
-    <item>
-      <title>アトロク - 2026年11月18日 (GTA超入門（Jini）_GTAは現代のアメリカ文学か？（矢倉喬士）)</title>
-      <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/aftersix/20261118_GTA%E8%B6%85%E5%85%A5%E9%96%80%EF%BC%88Jini%EF%BC%89_GTA%E3%81%AF%E7%8F%BE%E4%BB%A3%E3%81%AE%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E6%96%87%E5%AD%A6%E3%81%8B%EF%BC%9F%EF%BC%88%E7%9F%A2%E5%80%89%E5%96%AC%E5%A3%AB%EF%BC%89.aac" length="44380635" type="audio/aac" />
-      <guid isPermaLink="false">20261118_GTA超入門（Jini）_GTAは現代のアメリカ文学か？（矢倉喬士）.aac</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 -0000</pubDate>
       <itunes:duration>02:00:00</itunes:duration>
     </item>
   </channel>

@@ -6,8 +6,15 @@
     <description>tokyospeakeasy の音声Podcast (FMT)</description>
     <language>ja</language>
     <itunes:category text="News"/>
-    <lastBuildDate>Tue, 22 Dec 2026 18:01:56 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:01:33 -0000</lastBuildDate>
     
+    <item>
+      <title>tokyospeakeasy - 2026年12月24日 (神奈月＆キンタロー。)</title>
+      <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/tokyospeakeasy2/20261224_tokyospeakeasy_%E7%A5%9E%E5%A5%88%E6%9C%88%EF%BC%86%E3%82%AD%E3%83%B3%E3%82%BF%E3%83%AD%E3%83%BC%E3%80%82.aac" length="22190653" type="audio/aac" />
+      <guid isPermaLink="false">20261224_tokyospeakeasy_神奈月＆キンタロー。.aac</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 -0000</pubDate>
+      <itunes:duration>01:00:00</itunes:duration>
+    </item>
     <item>
       <title>tokyospeakeasy - 2026年12月23日 (山口智充＆元ちとせ)</title>
       <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/tokyospeakeasy2/20261223_tokyospeakeasy_%E5%B1%B1%E5%8F%A3%E6%99%BA%E5%85%85%EF%BC%86%E5%85%83%E3%81%A1%E3%81%A8%E3%81%9B.aac" length="22190651" type="audio/aac" />
