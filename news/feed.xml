@@ -8,7 +8,7 @@
     <link>https://veltozim.github.io/news/feed.xml</link>
     <atom:link href="https://veltozim.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:41:03 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:40:26 +0900</lastBuildDate>
     <itunes:author>ニュースまとめ</itunes:author>
     <itunes:summary>選んだニュースを1日4回、ジャンルのまとまりごとに自動で読み上げる個人用ポッドキャスト。</itunes:summary>
     <itunes:owner>
@@ -17,6 +17,42 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="News"/>
 
+    <item>
+        <title>12/24 12:00 テクノロジー・科学</title>
+        <description><![CDATA[<p>■ テクノロジー<br />・サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案 (00:00:00)<br />・AI玩具が危険回答 米で販売規制も (00:01:17)<br />・Opus 5.6が最も上から目線のモデルに (00:02:09)<br />・Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増 (00:02:57)<br />・Moonshot、Kimi 3.2 Flashを公開 (00:04:08)<br />・「どこもいない」AI人材、どう確保している？ AIソリューションを外販する矢崎総業に聞く (00:04:30)<br />・「お名前.com」サーバにまた不正アクセス、顧客の認証情報取得されたおそれ 一部サービス停止中 (00:05:35)<br />・ソフトウェアの特異点に入りつつあるという論考 (00:06:27)<br />・「ミリシタ」開発環境に不正アクセス、最大約50万アカウントの情報漏えい 課金履歴など (00:07:30)</p><p>■ 科学<br />・月探査機「SLIM」が見つけた5種類の岩石 月のマントルで起きた“入れ替わり”の証拠か (00:08:13)<br />・豪州のウサギ生物兵器が欧州で裏目に出た歴史 (00:09:25)<br />・スペースX、ロケット上下の「ダブルキャッチ」初成功 再使用へ前進 (00:10:25)<br />・はしか流行で地方住民を責めても解決しない (00:11:07)<br />・研究者の雇用状況調査 「無期ポストはないが有期なら」安定性に課題 (00:12:01)<br />・太平洋のエルニーニョはなぜ豪州の干ばつを招くか (00:12:41)<br />・ネイチャーが中国研究者の論文撤回 関連の臨床試験で6歳女児が死亡 (00:13:53)<br />・先住民の知識と衛星で見る湿地の変動 (00:14:57)<br />・直径100光年の空洞を削り出した若き星々 ウェッブ宇宙望遠鏡が観測した散開星団「NGC 602」 (00:15:58)<br />・大学進学率が過去最高の58.81％に 11年連続上昇、男女差はわずか3.00ポイントに縮小 (00:16:48)<br />・豪州の鳥インフル、予想ほど広がっていない (00:17:49)<br />・ESAの二重小惑星探査機「ヘラ」延長ミッションで別の小惑星「ベンゲラ」をフライバイ探査へ (00:19:06)</p>]]></description>
+        <guid isPermaLink="false">2026-12-24-1200-tech_science</guid>
+        <pubDate>Thu, 24 Dec 2026 12:00:00 +0900</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-24-1200-tech_science.mp3" length="14536084" type="audio/mpeg"/>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:duration>00:20:11</itunes:duration>
+    </item>
+    <item>
+        <title>12/24 12:00 国際</title>
+        <description><![CDATA[<p>■ 国際<br />・マレーシア首相アンワル氏、与党離脱でも政権維持 (00:00:00)<br />・ヒズボラ支持者がベイルート空港周辺を封鎖、抗議激化 (00:01:32)<br />・露ウクライナのクリスマス停戦は長期停戦につながるか (00:02:21)<br />・スペイン保守派、極右の支持で新議会を掌握 (00:03:24)<br />・米中の脆い休戦は2027年も保てるか (00:03:42)<br />・前線を離れキーウのレイブでバーテンダーに戻る兵士 (00:04:50)<br />・恐竜研究2026年のまとめ (00:05:19)<br />・内戦終結30年、グアテマラに平和も繁栄もなく (00:06:26)<br />・露軍への偽装勧誘 タイ人救出要請 (00:07:23)<br />・イラン抗議から1年、体制は統制を保つ (00:08:35)<br />・国連は今も機能するのか、立て直しの道 (00:09:38)<br />・欧州の移民政治は新たな段階へ (00:10:24)<br />・苦難で降伏させるプーチン氏の狙い、世論調査では不発 (00:11:19)<br />・リスクを恐れなかったハリウッドの伝説、イーストウッド氏 (00:12:21)<br />・セルビアの工場爆発、ロシア関与疑惑で関係に注目 (00:13:20)<br />・パキスタンの鉱物開発、対立と暴力で停滞 (00:13:49)</p>]]></description>
+        <guid isPermaLink="false">2026-12-24-1200-world</guid>
+        <pubDate>Thu, 24 Dec 2026 11:59:00 +0900</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-24-1200-world.mp3" length="10866679" type="audio/mpeg"/>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:duration>00:15:05</itunes:duration>
+    </item>
+    <item>
+        <title>12/24 12:00 経済・国内</title>
+        <description><![CDATA[<p>■ 経済<br />・日産とトヨタ、エンジン分野で提携交渉 HVシステムの提供を議論か (00:00:00)<br />・「11億円を自ら振り込んだ」エンジニア集団の悲劇 はてなを襲った巨額詐欺、IT企業の意外な盲点 (00:00:54)<br />・ANAは座席指定不可、JALは変動制マイルへ 苦境の国内線“値上げとサービス制限”の真相 (00:02:08)<br />・米中の関税合戦、来年7月まで「休戦」延長 トランプ氏「混乱回避」 (00:03:21)<br />・【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧 (00:03:58)<br />・AIが「6000ページの資料」を作る時代 なぜ最先端企業ほど「昭和の会話」に戻るのか？ (00:04:24)<br />・来年度経済成長率 実質+1.4％程度の見通し 消費税減税効果など (00:05:39)<br />・楽天証券の漏えい 顧客5人が提訴 (00:05:58)<br />・「50代はAI研修から外しておきました」が招く損失 メルカリ・NECの現場で起こっている変化とは (00:07:45)<br />・政府 ＥＶ補助 年末登録の車も対象へ (00:08:30)<br />・「5億円かけた政府AI」はなぜ期待外れか？ 行政DXを阻む“あいまいすぎる法律” (00:08:53)</p><p>■ 国内<br />・運転免許証の不適正流用は33道府県警に拡大 調査結果を公表 (00:09:57)<br />・出産無償化 妊婦全員に2万円給付 (00:10:24)<br />・陸自隊員死亡 5人逮捕から1週間 駐屯地での対応も焦点 (00:11:19)<br />・65歳以上の介護保険料 合計所得140万円以上の一部で引き上げへ (00:11:43)<br />・自民議員も「めちゃくちゃだ」 定数削減法、生煮え審議のまま成立 (00:12:00)<br />・フランス大統領選挙 1週間前倒しへ デモによる混乱懸念背景か (00:13:06)<br />・迷走した戦後50年国会決議 安倍氏らの謝罪反対、村山談話への伏線 (00:13:25)<br />・駐留経費日本側負担 5年1兆6000億円台で最終調整 日米両政府 (00:14:44)<br />・高市首相の動画、よく見る若者ほど支持率高く 見ない層の約3.6倍 (00:15:04)<br />・維新 インテリジェンス機能強化で提言 組織的な情報要員養成を (00:15:58)<br />・同志社高校 生徒の盗撮被害相次ぐ (00:16:20)</p>]]></description>
+        <guid isPermaLink="false">2026-12-24-1200-economy_domestic</guid>
+        <pubDate>Thu, 24 Dec 2026 11:58:00 +0900</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-24-1200-economy_domestic.mp3" length="12628411" type="audio/mpeg"/>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:duration>00:17:32</itunes:duration>
+    </item>
+    <item>
+        <title>12/24 12:00 天気・芸能・ランダム</title>
+        <description><![CDATA[<p>■ 芸能<br />・「あれは漫才じゃない」M-1決勝で大ウケの「ちゃんぴおんず」を認めなかった“ファイナリスト”芸人 (00:00:18)<br />・ちゃんみな氏の夫側 娘を巡り反論 (00:01:29)<br />・ゼロカラン、本気で「M-1」優勝を目指すため東京＆大阪での定期ライブ始動 (00:02:36)<br />・「病院に連れて行ってあげて」カリスマ実業家（44） 遺言公開＆ステーキ店で警察沙汰…相次ぐ“奇行”にネットで広がる心配の声 (00:03:42)<br />・ゴッドタン「マジ歌選手権」名曲×豪華ゲスト続々！スポットライトはママタルト、ネコニスズ (00:04:55)<br />・「ぶっちゃけ落ち目だった」河合郁人 キー局は単発のみでレギュラーは地方ばかり…関係者が語る“仕事の実情” (00:06:12)</p><p>■ ランダム枠<br />・Apple天気予報は無許可か 気象庁 (00:07:18)<br />・みずほFG 企業に買収資金を融資する専門のファンドを設立へ (00:08:28)<br />・学校銃暴力を防ぐのは何か、公衆衛生研究が示す対策 (00:08:47)<br />・細田守監督が語る「なぜ、AIの企画は面白くないのか」 アイデアの質が悪いのではなく…… (00:10:46)<br />・高市首相 陸自死亡事件「もう少し早く報告あればよかった」 (00:12:20)</p>]]></description>
+        <guid isPermaLink="false">2026-12-24-1200-mix</guid>
+        <pubDate>Thu, 24 Dec 2026 11:57:00 +0900</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-24-1200-mix.mp3" length="9254985" type="audio/mpeg"/>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:duration>00:12:51</itunes:duration>
+    </item>
     <item>
         <title>12/24 06:00 テクノロジー・科学</title>
         <description><![CDATA[<p>■ テクノロジー<br />・富士通の「脱人月」宣言が示す未来 2027年に向けたIT調達の現実解は？ (00:00:00)<br />・OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開 (00:00:33)<br />・AI玩具が危険回答 米で販売規制も (00:01:40)<br />・ムーンショットAI、Kimi 3.2 Flashを公開 (00:02:31)<br />・「AIによる投票禁止」音楽ナタリーが注意喚起 背景に「Museで懸賞大量応募」の動き？ (00:02:53)<br />・人工内耳の目立たない化を各社が競う (00:03:43)<br />・METR、AnthropicのAI監視体制を独立評価 AIが開発を妨害する恐れ (00:04:38)<br />・みずほも「iOS 18未満」の対応終了へ 不正送金対策、3メガそろって「iOS更新」求める (00:05:41)<br />・「不正アクセス受けた」企業13.2％ 2年で4ポイントの急増 対策は「ソフト導入」 (00:06:42)</p><p>■ 科学<br />・月探査機「SLIM」が見つけた5種類の岩石 月のマントルで起きた“入れ替わり”の証拠か (00:07:31)<br />・宇宙天気の地球大気への影響 東京科学大学などが衛星の軌道変化から解明 (00:08:42)<br />・研究者の雇用状況調査 「無期ポストはないが有期なら」安定性に課題 (00:09:33)<br />・ネイチャーが中国研究者の論文撤回 関連の臨床試験で6歳女児が死亡 (00:10:14)<br />・スペースX、ロケット上下の「ダブルキャッチ」初成功 再使用へ前進 (00:11:18)<br />・コンゴのエボラ調査、人々が頼る情報源 (00:11:59)<br />・豪州のウサギ細菌戦、欧州で裏目に出た経緯 (00:13:02)<br />・福島第一原発の廃炉工程、来夏改定へ 7年半ぶり、地元経済発展策も (00:14:02)<br />・病院感染をゲノム解析で早期発見 (00:15:05)<br />・はしか流行で農村の非接種者を責めても解決しない (00:16:15)<br />・子どもの自殺 死亡時刻のピークは夕方と深夜 関西医科大学と神戸大学が解明 (00:17:09)<br />・直径100光年の空洞を削り出した若き星々 ウェッブ宇宙望遠鏡が観測した散開星団「NGC 602」 (00:18:05)</p>]]></description>
@@ -52,42 +88,6 @@
         <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-24-0600-mix.mp3" length="12351855" type="audio/mpeg"/>
         <itunes:explicit>no</itunes:explicit>
         <itunes:duration>00:17:09</itunes:duration>
-    </item>
-    <item>
-        <title>12/23 18:00 テクノロジー・科学</title>
-        <description><![CDATA[<p>■ テクノロジー<br />・富士通の「脱人月」宣言が示す未来 2027年に向けたIT調達の現実解は？ (00:00:00)<br />・Google got Gemini back to the frontier (00:00:33)<br />・「ウマ娘」サービス再開 予告通り2週間でAWSに移行 (00:01:25)<br />・Mistral Discovery: Frontier AI in the hands of scientists (00:02:11)<br />・OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開 (00:03:03)<br />・Starship Caught (00:03:54)<br />・「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏 みずほは数千のAIエージェント管理へ (00:04:40)<br />・Claude新モデルに利用制限 批判 (00:05:28)</p><p>■ 科学<br />・福島第一原発の廃炉工程、来夏改定へ 7年半ぶり、地元経済発展策も (00:06:19)<br />・大学進学率が過去最高の58.81％に 11年連続上昇、男女差はわずか3.00ポイントに縮小 (00:07:22)<br />・直径100光年の空洞を削り出した若き星々 ウェッブ宇宙望遠鏡が観測した散開星団「NGC 602」 (00:08:10)<br />・Why blaming unvaccinated rural communities for the measles outbreak misses the problem – and maybe even the solution (00:08:59)<br />・研究者の雇用状況調査 「無期ポストはないが有期なら」安定性に課題 (00:09:53)<br />・グロービス経営大学院大学 全米コミュニケーション学会で優秀論文賞受賞 (00:10:34)<br />・冬至に入る柚子湯 どんな効能? (00:11:13)<br />・JAXAの月探査機「SLIM」は月のマントル由来とみられる岩石を月面で初めて観測していた (00:11:59)<br />・Benin’s progressive abortion law has improved safety and visibility, but barriers still limit access (00:12:55)<br />・AIが勝手に「集団結婚式」開催、「娘」も開発 自己保存図る動き？ (00:13:55)<br />・麻布大学生命・環境科学部の教員7名 2027年3月開幕「GREEN×EXPO 2027」で公開講座を担当 (00:14:46)</p>]]></description>
-        <guid isPermaLink="false">2026-12-23-1800-tech_science</guid>
-        <pubDate>Wed, 23 Dec 2026 18:00:00 +0900</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-23-1800-tech_science.mp3" length="11247224" type="audio/mpeg"/>
-        <itunes:explicit>no</itunes:explicit>
-        <itunes:duration>00:15:37</itunes:duration>
-    </item>
-    <item>
-        <title>12/23 18:00 国際</title>
-        <description><![CDATA[<p>■ 国際<br />・Ukraine strikes Crimea bridge again (00:00:00)<br />・Clint Eastwood, Oscar-winning Hollywood director, dies aged 96 (00:00:26)<br />・Xi-Putin-Trump summit was heavy on symbolism, light on substance – and not exactly a Yalta II (00:01:19)<br />・SpaceX makes historic double catch of Starship rocket (00:02:08)<br />・Iran-US conflict: Will tensions escalate again in 2027? (00:02:49)<br />・米大統領 イスラエル新首相と会談 (00:03:39)<br />・Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires (00:04:24)<br />・Mexican fisherman says SpaceX is hurting his catch (00:04:47)<br />・No immediate plan for further military action in Iran, says Trump after Eisenkot meeting (00:05:08)<br />・Hezbollah's protests grow as Lebanon, Israel push disarmament (00:06:00)<br />・'Here, you live in the moment': Oleh, wounded soldier, on raving in Kyiv (00:06:49)<br />・Hezbollah supporters block many roads in Lebanon’s Beirut (00:07:18)<br />・Inside Trump's $25m deal to buy American Red Cross building (00:08:01)<br />・Could Russia-Ukraine Christmas truce lead to a longer ceasefire? (00:08:28)<br />・UK man who raped wife in Pelicot-like case given life sentence (00:09:31)</p>]]></description>
-        <guid isPermaLink="false">2026-12-23-1800-world</guid>
-        <pubDate>Wed, 23 Dec 2026 17:59:00 +0900</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-23-1800-world.mp3" length="7142183" type="audio/mpeg"/>
-        <itunes:explicit>no</itunes:explicit>
-        <itunes:duration>00:09:55</itunes:duration>
-    </item>
-    <item>
-        <title>12/23 18:00 経済・国内</title>
-        <description><![CDATA[<p>■ 経済<br />・平日の通勤コロナ禍前と同水準に 「出社回帰が進む」 (00:00:00)<br />・データセンターのために「人工太陽」をつくるのか？ 細田守監督と核融合ベンチャーCEOが描く、人類の次章 (00:00:23)<br />・「有給は残しておきたいから」と欠勤する社員 会社はどう対応すべき？ (00:01:21)<br />・誤配・遅納で店舗が“あたふた” カインズ、5年の物流改革でどれだけ変わった？ (00:02:09)<br />・鴻池運輸、AI導入したら「作業が36％増えた」……そこから「工数21％削減」に逆転できたワケ (00:02:51)<br />・10月日銀会合の議事要旨 “物価2％安定の観点重要”の意見 (00:03:50)<br />・トヨタとマツダのディーラー５社に勧告 委託先に車を無償運搬させる (00:04:14)<br />・三菱重工、月1万5000人が使う「社内AI」 “たった4人“で開発、使われ続ける秘訣とは……？ (00:05:04)<br />・明暗分かれた「牛丼3社」決算 「吉野家は3割増」「松屋は3割減」――上期利益に差、なぜ？ (00:05:55)<br />・【きょうのおはBiz 12月23日(水)】“缶”で勝負! 日本酒新戦略 (00:06:53)</p><p>■ 国内<br />・中国核実験に強い懸念 日本政府 水面下でアメリカに伝達 (00:07:06)<br />・浜岡原発データ不正 規制委追加検査決定 改善確認まで審査せず (00:07:35)<br />・「NHK ONE」システムに不正アクセス 1800件余の個人情報漏えい (00:07:53)<br />・ミャンマー アウン・サン・スー・チー氏対応に苦慮 日本政府 (00:08:11)<br />・相次ぐ不祥事に私的「訓練」問題 高市首相、国会閉会後に何を語る？ (00:08:35)<br />・民主改革、所属議員の立憲復党を容認 党どうし「再結集」協議は継続 (00:09:29)<br />・定数削減法案、成立の公算大 参考人「むしろ増やすべきだ」と主張も (00:10:06)<br />・上皇さま 93歳の誕生日 (00:10:57)<br />・学校医などの公務災害補償改正法 参院文教委で可決 (00:11:04)<br />・720kg鋼板落下 測量中の男性死亡 (00:11:17)</p>]]></description>
-        <guid isPermaLink="false">2026-12-23-1800-economy_domestic</guid>
-        <pubDate>Wed, 23 Dec 2026 17:58:00 +0900</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-23-1800-economy_domestic.mp3" length="8723338" type="audio/mpeg"/>
-        <itunes:explicit>no</itunes:explicit>
-        <itunes:duration>00:12:06</itunes:duration>
-    </item>
-    <item>
-        <title>12/23 18:00 天気・芸能・ランダム</title>
-        <description><![CDATA[<p>■ 芸能<br />・不倫に三角関係… 石橋静河には「恋多き女」を演じ切ってほしい 「清純と忍耐」が大好きな朝ドラに新風を【ブラッサム】 (00:00:36)<br />・「自己中ヒロインにしっぺ返しが」朝ドラ『ブラッサム』 錦戸亮の登場に制作関係者が期待する“巻き返し” (00:01:24)<br />・「反則だよ」『ウイニング競馬』テレ東若手女性アナ、“太もも見せ”ミニスカサンタ姿に驚嘆…泥臭い経歴＆天然キャラで“鷲見玲奈超え”の勢い (00:02:18)<br />・山﨑賢人・松下洸平の“友情のゆがみ”取り巻く「殺人の門」相関図、武井咲や森田望智の姿も (00:03:12)<br />・松本明子、溺愛する一人息子の妻に毎日連絡 その内容にスタジオ悲鳴「それはダメよ！」 (00:04:12)<br />・河合郁人「コンプラ違反」を招いた2つの“焦り” グループ脱退で後ろ盾をなくし、「MCのできる後輩」が次々と… (00:05:02)<br />・「後輩や目下の相手に厳しい」河合郁人 楽屋で説教していたことも…カメラ外での“俺様”素顔 (00:06:03)<br />・19万馬券的中！ 笑福亭鶴瓶“最後の弟子”が歴代優勝馬の頭文字で読み解く有馬記念の“大本命” (00:06:59)<br />・ジョシュ・ハートネット主演、「ジョン・ウィック」製作陣が贈るアクション映画公開 (00:07:53)<br />・竹下景子、倉本聰さんから教えられたことを明かす「私が本当に下手くそだったから…」 (00:08:39)</p><p>■ ランダム枠<br />・‘We joke about dying while dancing’: How Kyiv’s techno scene helps Daryna live with war (00:09:26)<br />・ランチ代「300円未満が最多」背景 (00:10:01)<br />・New York governor vetoes threat to the open web (00:10:54)<br />・介護保険サービス 自己負担2割の対象拡大を正式決定 厚労省 (00:11:33)<br />・東京都「大学発スタートアップ創出支援事業」採択22大学が集結 異なる専門性を持つ大学との連携に意欲的 (00:11:53)</p>]]></description>
-        <guid isPermaLink="false">2026-12-23-1800-mix</guid>
-        <pubDate>Wed, 23 Dec 2026 17:57:00 +0900</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/news/2026-12-23-1800-mix.mp3" length="9311371" type="audio/mpeg"/>
-        <itunes:explicit>no</itunes:explicit>
-        <itunes:duration>00:12:55</itunes:duration>
     </item>
 </channel>
 </rss>
