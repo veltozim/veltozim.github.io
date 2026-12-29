@@ -18,6 +18,15 @@
     <itunes:image href=""/>
 
     <item>
+        <title>日本のヒップホップはこのままでいいの？ - 2026年12月30日</title>
+        <description>配信者: Rap_EJ</description>
+        <link>https://www.youtube.com/@rap_ej</link>
+        <guid isPermaLink="false">12-30：日本のヒップホップはこのままでいいの？.m4a</guid>
+        <pubDate>Tue, 29 Dec 2026 13:01:57 +0000</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/rap_ej/12-30%EF%BC%9A%E6%97%A5%E6%9C%AC%E3%81%AE%E3%83%92%E3%83%83%E3%83%97%E3%83%9B%E3%83%83%E3%83%97%E3%81%AF%E3%81%93%E3%81%AE%E3%81%BE%E3%81%BE%E3%81%A7%E3%81%84%E3%81%84%E3%81%AE%EF%BC%9F.m4a" length="8438178" type="audio/mp4"/>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
         <title>あらゆる業種で成果を出すラッパーたちに学ぶお金の稼ぎ方 - 2026年12月22日</title>
         <description>配信者: Rap_EJ</description>
         <link>https://www.youtube.com/@rap_ej</link>
@@ -51,15 +60,6 @@
         <guid isPermaLink="false">11-30：ヒップホップ界の常識は世間の非常識な件.m4a</guid>
         <pubDate>Sun, 29 Nov 2026 11:02:40 +0000</pubDate>
         <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/rap_ej/11-30%EF%BC%9A%E3%83%92%E3%83%83%E3%83%97%E3%83%9B%E3%83%83%E3%83%97%E7%95%8C%E3%81%AE%E5%B8%B8%E8%AD%98%E3%81%AF%E4%B8%96%E9%96%93%E3%81%AE%E9%9D%9E%E5%B8%B8%E8%AD%98%E3%81%AA%E4%BB%B6.m4a" length="9690602" type="audio/mp4"/>
-        <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-        <title>ドーパミンに疲れた現代人のためのスローでチルなR&amp;B入門 - 2026年11月23日</title>
-        <description>配信者: Rap_EJ</description>
-        <link>https://www.youtube.com/@rap_ej</link>
-        <guid isPermaLink="false">11-23：ドーパミンに疲れた現代人のためのスローでチルなR&amp;B入門.m4a</guid>
-        <pubDate>Sun, 22 Nov 2026 11:04:30 +0000</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/rap_ej/11-23%EF%BC%9A%E3%83%89%E3%83%BC%E3%83%91%E3%83%9F%E3%83%B3%E3%81%AB%E7%96%B2%E3%82%8C%E3%81%9F%E7%8F%BE%E4%BB%A3%E4%BA%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%82%B9%E3%83%AD%E3%83%BC%E3%81%A7%E3%83%81%E3%83%AB%E3%81%AAR%26B%E5%85%A5%E9%96%80.m4a" length="8913263" type="audio/mp4"/>
         <itunes:explicit>no</itunes:explicit>
     </item>
 </channel>
