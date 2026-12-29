@@ -18,6 +18,15 @@
     <itunes:image href=""/>
 
     <item>
+        <title>吉田修平さんと語るゲームの現在と未来 ep687 - 2026年12月30日</title>
+        <description>配信者: backspace</description>
+        <link>https://www.youtube.com/@backspace</link>
+        <guid isPermaLink="false">12-30：吉田修平さんと語るゲームの現在と未来 ep687.m4a</guid>
+        <pubDate>Tue, 29 Dec 2026 11:09:23 +0000</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/backspace/12-30%EF%BC%9A%E5%90%89%E7%94%B0%E4%BF%AE%E5%B9%B3%E3%81%95%E3%82%93%E3%81%A8%E8%AA%9E%E3%82%8B%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E7%8F%BE%E5%9C%A8%E3%81%A8%E6%9C%AA%E6%9D%A5%20ep687.m4a" length="99991263" type="audio/mp4"/>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
         <title>ドリキンのiPhoneカメラアプリGST-1、松尾さんのKindleリアルタイム - 2026年12月28日</title>
         <description>配信者: backspace</description>
         <link>https://www.youtube.com/@backspace</link>
@@ -51,15 +60,6 @@
         <guid isPermaLink="false">12-14：backspace.fm 【日曜午後1時開始】ep684.m4a</guid>
         <pubDate>Sun, 13 Dec 2026 11:14:44 +0000</pubDate>
         <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/backspace/12-14%EF%BC%9Abackspace.fm%20%E3%80%90%E6%97%A5%E6%9B%9C%E5%8D%88%E5%BE%8C1%E6%99%82%E9%96%8B%E5%A7%8B%E3%80%91ep684.m4a" length="89716300" type="audio/mp4"/>
-        <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-        <title>backspace.fm 【日曜午前10時開始】ep683 - 2026年12月06日</title>
-        <description>配信者: backspace</description>
-        <link>https://www.youtube.com/@backspace</link>
-        <guid isPermaLink="false">12-06：backspace.fm 【日曜午前10時開始】ep683.m4a</guid>
-        <pubDate>Sun, 06 Dec 2026 11:14:54 +0000</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/backspace/12-06%EF%BC%9Abackspace.fm%20%E3%80%90%E6%97%A5%E6%9B%9C%E5%8D%88%E5%89%8D10%E6%99%82%E9%96%8B%E5%A7%8B%E3%80%91ep683.m4a" length="92516807" type="audio/mp4"/>
         <itunes:explicit>no</itunes:explicit>
     </item>
 </channel>
