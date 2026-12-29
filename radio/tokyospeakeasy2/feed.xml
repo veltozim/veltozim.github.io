@@ -6,8 +6,15 @@
     <description>tokyospeakeasy の音声Podcast (FMT)</description>
     <language>ja</language>
     <itunes:category text="News"/>
-    <lastBuildDate>Mon, 28 Dec 2026 18:01:17 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:12:00 -0000</lastBuildDate>
     
+    <item>
+      <title>tokyospeakeasy - 2026年12月30日 (椿鬼奴＆堂島孝平)</title>
+      <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/tokyospeakeasy2/20261230_tokyospeakeasy_%E6%A4%BF%E9%AC%BC%E5%A5%B4%EF%BC%86%E5%A0%82%E5%B3%B6%E5%AD%9D%E5%B9%B3.aac" length="22186352" type="audio/aac" />
+      <guid isPermaLink="false">20261230_tokyospeakeasy_椿鬼奴＆堂島孝平.aac</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0000</pubDate>
+      <itunes:duration>01:00:00</itunes:duration>
+    </item>
     <item>
       <title>tokyospeakeasy - 2026年12月29日 (大槻ケンヂ＆掟ポルシェ)</title>
       <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/tokyospeakeasy2/20261229_tokyospeakeasy_%E5%A4%A7%E6%A7%BB%E3%82%B1%E3%83%B3%E3%83%82%EF%BC%86%E6%8E%9F%E3%83%9D%E3%83%AB%E3%82%B7%E3%82%A7.aac" length="22190601" type="audio/aac" />
