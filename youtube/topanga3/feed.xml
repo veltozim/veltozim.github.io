@@ -18,6 +18,15 @@
     <itunes:image href=""/>
 
     <item>
+        <title>TOPANGA TV 730 年内ラスト！今年もありがとうございました！ - 2026年12月31日</title>
+        <description>配信者: トパンガ</description>
+        <link>https://www.youtube.com/@topanga3</link>
+        <guid isPermaLink="false">12-31：TOPANGA TV 730 年内ラスト！今年もありがとうございました！.m4a</guid>
+        <pubDate>Wed, 30 Dec 2026 20:11:13 +0000</pubDate>
+        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/topanga3/12-31%EF%BC%9ATOPANGA%20TV%20730%20%E5%B9%B4%E5%86%85%E3%83%A9%E3%82%B9%E3%83%88%EF%BC%81%E4%BB%8A%E5%B9%B4%E3%82%82%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%EF%BC%81.m4a" length="98255306" type="audio/mp4"/>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
         <title>勝ちたがりTV670 飲みたがり忘年会 - 2026年12月30日</title>
         <description>配信者: トパンガ</description>
         <link>https://www.youtube.com/@topanga3</link>
@@ -51,15 +60,6 @@
         <guid isPermaLink="false">12-22：【全編視聴は『Wizfan』】TOPANGA CHAMPIONSHIP FUTU.m4a</guid>
         <pubDate>Tue, 22 Dec 2026 11:07:33 +0000</pubDate>
         <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/topanga3/12-22%EF%BC%9A%E3%80%90%E5%85%A8%E7%B7%A8%E8%A6%96%E8%81%B4%E3%81%AF%E3%80%8EWizfan%E3%80%8F%E3%80%91TOPANGA%20CHAMPIONSHIP%20FUTU.m4a" length="32827657" type="audio/mp4"/>
-        <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-        <title>【全編視聴は『Wizfan』】TOPANGA CHAMPIONSHIP FUTU - 2026年12月21日</title>
-        <description>配信者: トパンガ</description>
-        <link>https://www.youtube.com/@topanga3</link>
-        <guid isPermaLink="false">12-21：【全編視聴は『Wizfan』】TOPANGA CHAMPIONSHIP FUTU.m4a</guid>
-        <pubDate>Mon, 21 Dec 2026 13:04:29 +0000</pubDate>
-        <enclosure url="https://pub-96dbc39af9e0495e99e6279bf489a92d.r2.dev/topanga3/12-21%EF%BC%9A%E3%80%90%E5%85%A8%E7%B7%A8%E8%A6%96%E8%81%B4%E3%81%AF%E3%80%8EWizfan%E3%80%8F%E3%80%91TOPANGA%20CHAMPIONSHIP%20FUTU.m4a" length="112095917" type="audio/mp4"/>
         <itunes:explicit>no</itunes:explicit>
     </item>
 </channel>
