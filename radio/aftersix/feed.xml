@@ -6,8 +6,15 @@
     <description>アトロク の音声Podcast (TBS)</description>
     <language>ja</language>
     <itunes:category text="News"/>
-    <lastBuildDate>Tue, 29 Dec 2026 18:11:59 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:02:17 -0000</lastBuildDate>
     
+    <item>
+      <title>アトロク - 2026年12月30日 (アトロク)</title>
+      <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/aftersix/20261230_%E3%82%A2%E3%83%88%E3%83%AD%E3%82%AF.aac" length="44381082" type="audio/aac" />
+      <guid isPermaLink="false">20261230_アトロク.aac</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 -0000</pubDate>
+      <itunes:duration>02:00:00</itunes:duration>
+    </item>
     <item>
       <title>アトロク - 2026年12月29日 (アトロク)</title>
       <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/aftersix/20261229_%E3%82%A2%E3%83%88%E3%83%AD%E3%82%AF.aac" length="44381250" type="audio/aac" />
@@ -139,13 +146,6 @@
       <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/aftersix/20261126_%E6%98%A0%E7%94%BB%E3%80%8E%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%BB%E3%82%AD%E3%83%A3%E3%83%AD%E3%83%AB%203%E4%BA%BA%E3%81%AE%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E3%81%9F%E3%81%A1%E3%80%8F%E8%A9%95%E8%AB%96_TiDE%EF%BC%88%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AALIVE%EF%BC%89.aac" length="44381148" type="audio/aac" />
       <guid isPermaLink="false">20261126_映画『クリスマス・キャロル 3人のゴーストたち』評論_TiDE（スタジオLIVE）.aac</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 -0000</pubDate>
-      <itunes:duration>02:00:00</itunes:duration>
-    </item>
-    <item>
-      <title>アトロク - 2026年11月25日 (GTA６感想大会)</title>
-      <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/aftersix/20261125_GTA%EF%BC%96%E6%84%9F%E6%83%B3%E5%A4%A7%E4%BC%9A.aac" length="44381250" type="audio/aac" />
-      <guid isPermaLink="false">20261125_GTA６感想大会.aac</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 -0000</pubDate>
       <itunes:duration>02:00:00</itunes:duration>
     </item>
   </channel>

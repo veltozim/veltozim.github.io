@@ -6,8 +6,15 @@
     <description>tokyospeakeasy の音声Podcast (FMT)</description>
     <language>ja</language>
     <itunes:category text="News"/>
-    <lastBuildDate>Tue, 29 Dec 2026 18:12:00 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:02:18 -0000</lastBuildDate>
     
+    <item>
+      <title>tokyospeakeasy - 2026年12月31日 (井森美幸＆JOY)</title>
+      <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/tokyospeakeasy2/20261231_tokyospeakeasy_%E4%BA%95%E6%A3%AE%E7%BE%8E%E5%B9%B8%EF%BC%86JOY.aac" length="22190643" type="audio/aac" />
+      <guid isPermaLink="false">20261231_tokyospeakeasy_井森美幸＆JOY.aac</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 -0000</pubDate>
+      <itunes:duration>01:00:00</itunes:duration>
+    </item>
     <item>
       <title>tokyospeakeasy - 2026年12月30日 (椿鬼奴＆堂島孝平)</title>
       <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/tokyospeakeasy2/20261230_tokyospeakeasy_%E6%A4%BF%E9%AC%BC%E5%A5%B4%EF%BC%86%E5%A0%82%E5%B3%B6%E5%AD%9D%E5%B9%B3.aac" length="22186352" type="audio/aac" />
