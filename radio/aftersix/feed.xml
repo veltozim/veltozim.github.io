@@ -6,8 +6,15 @@
     <description>アトロク の音声Podcast (TBS)</description>
     <language>ja</language>
     <itunes:category text="News"/>
-    <lastBuildDate>Wed, 30 Dec 2026 18:02:17 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:01:54 -0000</lastBuildDate>
     
+    <item>
+      <title>アトロク - 2026年12月31日 (アトロク)</title>
+      <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/aftersix/20261231_%E3%82%A2%E3%83%88%E3%83%AD%E3%82%AF.aac" length="44381250" type="audio/aac" />
+      <guid isPermaLink="false">20261231_アトロク.aac</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 -0000</pubDate>
+      <itunes:duration>02:00:00</itunes:duration>
+    </item>
     <item>
       <title>アトロク - 2026年12月30日 (アトロク)</title>
       <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/aftersix/20261230_%E3%82%A2%E3%83%88%E3%83%AD%E3%82%AF.aac" length="44381082" type="audio/aac" />
@@ -139,13 +146,6 @@
       <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/aftersix/20261130_%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%BB%E3%82%B5%E3%82%B5%E3%83%80%E3%83%B3%E3%82%B4%E3%83%BB%E3%83%9E%E3%82%B7%E3%83%B3%20%E7%A5%9E%E4%BF%9D%E7%94%BA%E3%81%AE%E3%81%B5%E3%81%97%E3%81%8E%E3%82%92%E7%99%BA%E8%A6%8B%EF%BC%81_%E3%82%B5%E3%82%B5%E3%83%80%E3%83%B3%E3%82%B4%E9%81%B8%E6%89%8B%E3%81%8C%E9%81%B8%E3%81%B6%E3%80%8E%E3%83%97%E3%83%AD%E3%83%AC%E3%82%B9%E7%95%8C%E3%81%AE%E6%9C%80%E6%96%B0%E3%83%88%E3%83%94%E3%83%83%E3%82%AF%E3%82%B9%E3%80%8F.aac" length="44381250" type="audio/aac" />
       <guid isPermaLink="false">20261130_スーパー・ササダンゴ・マシン 神保町のふしぎを発見！_ササダンゴ選手が選ぶ『プロレス界の最新トピックス』.aac</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 -0000</pubDate>
-      <itunes:duration>02:00:00</itunes:duration>
-    </item>
-    <item>
-      <title>アトロク - 2026年11月26日 (映画『クリスマス・キャロル 3人のゴーストたち』評論_TiDE（スタジオLIVE）)</title>
-      <enclosure url="https://pub-21ca56a178674f60b9902a88754703b9.r2.dev/aftersix/20261126_%E6%98%A0%E7%94%BB%E3%80%8E%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%BB%E3%82%AD%E3%83%A3%E3%83%AD%E3%83%AB%203%E4%BA%BA%E3%81%AE%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E3%81%9F%E3%81%A1%E3%80%8F%E8%A9%95%E8%AB%96_TiDE%EF%BC%88%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AALIVE%EF%BC%89.aac" length="44381148" type="audio/aac" />
-      <guid isPermaLink="false">20261126_映画『クリスマス・キャロル 3人のゴーストたち』評論_TiDE（スタジオLIVE）.aac</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 -0000</pubDate>
       <itunes:duration>02:00:00</itunes:duration>
     </item>
   </channel>
